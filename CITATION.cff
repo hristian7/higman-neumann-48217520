@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Equation 48217520 implies the Higman–Neumann law on finite magmas: a Lean 4 proof"
+type: software
+authors:
+  - given-names: Hristian
+    family-names: Ignev
+repository-code: "https://github.com/hristian7/higman-neumann-48217520"
+license: Apache-2.0
+abstract: >-
+  A Lean 4 proof, built inside the Equational Theories Project, that the magma law
+  x = y ◇ ((((x ◇ x) ◇ x) ◇ ((y ◇ z) ◇ y)) ◇ (z ◇ y)) (Equation 48217520) implies the
+  Higman–Neumann law (Equation 42323216) on every finite magma, with the converse on all
+  magmas. The proof was found and formalized by AI agents under the author's direction.
+keywords:
+  - equational theories
+  - magmas
+  - Higman–Neumann
+  - group division
+  - Lean 4

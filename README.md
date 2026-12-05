@@ -84,7 +84,9 @@ The proof was found and formalized by AI agents (OpenAI Codex), directed by the 
 
 ## About the author
 
-_To be written by the repository owner._
+**Hristian Ignev** (Христиан Игнев). _A short introduction, in the author's own words, will follow._
+
+To cite this repository, use GitHub's "Cite this repository" button or [CITATION.cff](CITATION.cff).
 
 ## License
 
