@@ -1,0 +1,5 @@
+Machine: 8-core x86-64 laptop, WSL2 Ubuntu "26.04", memory cap 12GB + 24GB swap
+Lab branch: ae97a787a9d6657693a21cab5d69b8eca168507e
+ETP commit: 02b063b67143a897f070803482691c820770501d
+Lean: Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+Lean4Lean commit: 3dc52e0cd8a218e09de9ead031f52a2675734fe7

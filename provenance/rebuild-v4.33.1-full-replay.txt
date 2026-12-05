@@ -1,0 +1,45 @@
+Target.lean: OK
+AllFinite.lean: OK
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Strict compile Target.lean
+Strict compile AuditPolicy.lean
+Strict compile Algebra.lean
+Strict compile InfiniteElementary.lean
+Strict compile FiniteRows.lean
+OpenHN.finite_surjective_of_injective uses [propext, Classical.choice]
+OpenHN.candidate_bijective_of_finite uses [propext, Classical.choice]
+Strict compile IsotopeFunctions.lean
+OpenHN.candidate_group_isotope_functions uses [Classical.choice, Quot.sound]
+Strict compile Isotope.lean
+Strict compile Twisted.lean
+Strict compile CenterDefs.lean
+Strict compile GroupForm.lean
+Strict compile ../proofs/AbelianElimination.lean
+OpenHN.FiniteElimination.candidate_abelian_annihilator uses [propext, Classical.choice, Quot.sound]
+OpenHN.FiniteElimination.candidate_abelian_operators uses [propext, Classical.choice, Quot.sound]
+OpenHN.FiniteElimination.candidate_abelian_operators_unrestricted uses [propext, Classical.choice, Quot.sound]
+OpenHN.FiniteElimination.candidate_abelian_maps_unrestricted uses [propext, Classical.choice, Quot.sound]
+OpenHN.FiniteElimination.candidate_abelian_maps uses [propext, Classical.choice, Quot.sound]
+Strict compile ../proofs/AbelianEndomorphisms.lean
+OpenHN.FiniteElimination.abelian_coefficients_of_candidate uses [propext, Quot.sound]
+OpenHN.FiniteElimination.maps_eq_one_of_abelian_affine uses [propext, Classical.choice, Quot.sound]
+OpenHN.FiniteElimination.reference_of_abelian_affine_with_period uses [propext, Classical.choice, Quot.sound]
+OpenHN.FiniteElimination.reference_of_abelian_affine uses [propext, Classical.choice, Quot.sound]
+Strict compile CenterLift.lean
+OpenHN.same_of_quotient_same uses [propext, Classical.choice, Quot.sound]
+Strict compile InnerGroup.lean
+Strict compile OuterGroup.lean
+Strict compile AllFinite.lean
+leanchecker Target AuditPolicy Algebra InfiniteElementary FiniteRows IsotopeFunctions Isotope Twisted CenterDefs GroupForm AbelianElimination AbelianEndomorphisms CenterLift InnerGroup OuterGroup AllFinite
+Lean kernel replay passed.
+OpenHN.reference_of_finite.{u_1} {α : Type u_1} [Finite α] {op : α → α → α} (h : OpenHN.candidate op) :
+  OpenHN.reference op
+'OpenHN.reference_of_finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+Lean4Lean Target AuditPolicy Algebra InfiniteElementary
+checked 26 declarations
+Lean4Lean FiniteRows IsotopeFunctions Isotope Twisted
+checked 15 declarations
+Lean4Lean CenterDefs GroupForm AbelianElimination AbelianEndomorphisms
+checked 115 declarations
+Lean4Lean CenterLift InnerGroup OuterGroup AllFinite
+checked 153 declarations

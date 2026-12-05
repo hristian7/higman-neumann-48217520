@@ -1,0 +1,48 @@
+Frozen statement, two free group expansions, and abelian and central coefficients passed.
+AbelianEndomorphisms.expanded (including constant): OK
+z equation factors on the left by g: OK
+gf: OK
+move: OK
+g2s: OK
+g2f: OK
+g3f: OK
+g3f2: OK
+g3f3: OK
+yLeft: OK
+yRight: OK
+xFirst: OK
+xSecond: OK
+xThird: OK
+Y normalization: OK
+X normalization: OK
+aMove: OK
+bMove: OK
+eliminate_sum a: OK
+eliminate_sum b: OK
+factor8: OK
+factor15: OK
+factor7: OK
+qSquare factor: OK
+delta certificate: OK
+factor at 8: OK
+highSquare reduction: OK
+skew transport: OK
+dRight from square-zero: OK
+dT2: OK
+dT3 and dT4 reduction of dY: OK
+Td: OK
+right X before d*t=d: OK
+right Y before d*t=d: OK
+integer cancellation (right Y − 7 × right X): OK
+X at s=1: OK
+Y at s=1 modulo t²=1: OK
+Noncommutative sibling expansion: OK
+Third input: g^3 = Ad(M) gfgf^2, M=g²(k)g(f(k))⁻¹.
+Outer quotient: b² = a b a².
+Second input: product of two automorphism values equals another such product after conjugation: OK
+Abelian coefficients X, Y, Z from the exact sibling law: OK
+Abelian p-adic lift coefficients: N+3M, -N-4M, 3N-M. The first two force N=M=0.
+Central lift coefficients: α+3β, -α-4β, 3α-β. Constant -3α(k)+2β(k).
+For twists trivial on the center and quotient, varying x and y forces β=α=0.
+First input: after E=(gf²)⁻¹, Ad(E(k))E(x)·f²(x)=Ad(f(k))g(x)·(fg)(x): OK
+Linear search filter: (f^4+f^3) g f² − f^4 g = 1 after the z and x equations.

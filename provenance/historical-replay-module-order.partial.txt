@@ -1,0 +1,27 @@
+modules=(
+    Target Algebra Finite Affine Isotope Automorphism CyclicAffine PrimeCard
+    SecondMap TwistRing AffineEndRing FactorLaw AbelianCase GroupForm
+    CommutativeGroup CenterLift InnerGroup OuterGroup AllFinite
+)
+if [[ "${1:-}" == "--infinite" ]]; then
+    modules+=(
+        InfiniteReduction FiniteSeparation CountableReduction CubeIdentity IdempotentCase
+        TranslationInteger BinaryWordCheck BinaryCertificateData BinaryAffine
+    )
+    python3 affine_ideal.py --degree 13 --lean "$work/BinaryCertificateData.lean"
+    cmp BinaryCertificateData.lean "$work/BinaryCertificateData.lean"
+fi
+for module in "${modules[@]}"; do
+    lean -DwarningAsError=true -o "$work/$module.olean" "$module.lean"
+done
+lean -DwarningAsError=true FollowUpAudit.lean
+lean -DwarningAsError=true CompositeAudit.lean
+if [[ "${1:-}" == "--infinite" ]]; then
+    lean -DwarningAsError=true InfiniteAudit.lean
+fi
+leanchecker "${modules[@]}"
+if [[ -n "${LEAN4LEAN:-}" ]]; then
+    for ((offset=0; offset < ${#modules[@]}; offset+=4)); do
+        "$LEAN4LEAN" "${modules[@]:offset:4}"
+    done
+fi

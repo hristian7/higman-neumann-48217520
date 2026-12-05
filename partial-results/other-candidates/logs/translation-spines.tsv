@@ -1,0 +1,13 @@
+equation	translation_factors_outer_to_inner	inner_map	universal_bijections
+48217671	row y, column (y◇z), column ((z◇y)◇y)	((x◇x)◇x)	column,row
+58095440	row y, column z	(((y◇y)◇x)◇(((x◇x)◇z)◇y))	column,row
+73169078	row (y◇y)	(((x◇x)◇y)◇((x◇z)◇(y◇z)))	none
+73169229	row (y◇y)	(((x◇x)◇z)◇((x◇y)◇(z◇y)))	none
+102743259		(((y◇y)◇((x◇y)◇x))◇((y◇z)◇(x◇z)))	none
+102745815		(((y◇y)◇((y◇x)◇x))◇((x◇z)◇(y◇z)))	none
+102749116		(((y◇y)◇((z◇x)◇x))◇((x◇w)◇(z◇w)))	none
+113067945		((((y◇y)◇(y◇x))◇(z◇y))◇((x◇x)◇z))	none
+113071354		((((y◇y)◇(z◇x))◇(y◇z))◇((x◇x)◇y))	none
+121884950	column (y◇z), row (y◇y), row z	(x◇((x◇x)◇y))	column,row
+122693826		(((y◇y)◇(((y◇x)◇z)◇(x◇z)))◇(x◇y))	none
+122697948		(((y◇y)◇(((z◇x)◇w)◇(x◇w)))◇(x◇z))	none

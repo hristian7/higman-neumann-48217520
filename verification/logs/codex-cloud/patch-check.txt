@@ -1,0 +1,26 @@
+ data/Higman-Neumann.json                           |   2 +-
+ data/Higman-Neumann.md                             |   6 +-
+ equational_theories.lean                           |   1 +
+ equational_theories/Equations/Basic.lean           |   3 +
+ .../ManuallyProved/HigmanNeumann48217520.lean      |  32 ++
+ .../HigmanNeumann48217520/AbelianElimination.lean  | 385 +++++++++++++++++++++
+ .../AbelianEndomorphisms.lean                      | 225 ++++++++++++
+ .../HigmanNeumann48217520/Algebra.lean             | 132 +++++++
+ .../HigmanNeumann48217520/AllFinite.lean           |  55 +++
+ .../HigmanNeumann48217520/AuditPolicy.lean         |  13 +
+ .../HigmanNeumann48217520/CenterDefs.lean          |  32 ++
+ .../HigmanNeumann48217520/CenterLift.lean          | 295 ++++++++++++++++
+ .../HigmanNeumann48217520/FiniteRows.lean          | 103 ++++++
+ .../HigmanNeumann48217520/GroupForm.lean           | 127 +++++++
+ .../HigmanNeumann48217520/InfiniteElementary.lean  |  62 ++++
+ .../HigmanNeumann48217520/InnerGroup.lean          | 135 ++++++++
+ .../HigmanNeumann48217520/Isotope.lean             |  27 ++
+ .../HigmanNeumann48217520/IsotopeFunctions.lean    | 139 ++++++++
+ .../HigmanNeumann48217520/OuterGroup.lean          | 236 +++++++++++++
+ .../HigmanNeumann48217520/Target.lean              |  13 +
+ .../HigmanNeumann48217520/Twisted.lean             |   9 +
+ paper/higman.tex                                   |   8 +-
+ 22 files changed, 2034 insertions(+), 6 deletions(-)
+Frozen Target.lean SHA-256 939f6315f69dfb8242f75b37388d14c398c5555e044c9d4565c765dbef084135
+{'HN-equivalent': 179, 'finite-equivalent': 22, 'unknown-candidate': 12}
+All three patches apply together to the pinned upstream tree.

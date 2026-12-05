@@ -1,0 +1,2 @@
+BinaryCertificateData:thmDecl OpenHN.BinaryWords.equal_maps_certificate._proof_1_1: lean4lean took 16664
+checked 114 declarations

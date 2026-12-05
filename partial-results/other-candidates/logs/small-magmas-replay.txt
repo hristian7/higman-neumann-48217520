@@ -1,0 +1,15 @@
+Reference models by size 1, 2, 3: [1, 2, 3]
+48217520 [1, 2, 3] no countermodel through size 3
+48217671 [1, 2, 3] no countermodel through size 3
+58095440 [1, 2, 3] no countermodel through size 3
+73169078 [1, 2, 3] no countermodel through size 3
+73169229 [1, 2, 3] no countermodel through size 3
+102743259 [1, 2, 3] no countermodel through size 3
+102745815 [1, 2, 3] no countermodel through size 3
+102749116 [1, 2, 3] no countermodel through size 3
+113067945 [1, 2, 3] no countermodel through size 3
+113071354 [1, 2, 3] no countermodel through size 3
+121884950 [1, 2, 3] no countermodel through size 3
+122693826 [1, 2, 3] no countermodel through size 3
+122697948 [1, 2, 3] no countermodel through size 3
+0 of 13 questions refuted

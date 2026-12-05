@@ -1,0 +1,2 @@
+'OpenHN.Bonus.finite_translations_58095440' depends on axioms: [propext, Classical.choice]
+'OpenHN.Bonus.finite_translations_121884950' depends on axioms: [propext, Classical.choice]

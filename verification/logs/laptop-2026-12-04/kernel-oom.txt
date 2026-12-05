@@ -1,0 +1,7 @@
+Transcribed from `journalctl -k` output shown during the session on 2026-12-04, after the first
+kernel replay (leanchecker) stopped. The system journal did not persist across the restart that
+followed, so this line cannot be regenerated. The host name is replaced with "host".
+
+Dec 04 21:09:03 host kernel: Out of memory: Killed process 13902 (leanchecker) total-vm:19622024kB, anon-rss:11467076kB, file-rss:780kB, shmem-rss:0kB, UID:1000 pgtables:65140kB oom_score_adj:0
+
+At the time, WSL2 was capped at 12 GB of memory with 3 GB of swap. The rerun used 12 GB plus 24 GB of swap.

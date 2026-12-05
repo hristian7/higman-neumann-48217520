@@ -1,0 +1,31 @@
+diff --git a/Main.lean b/Main.lean
+index 83c8440..48625fd 100644
+--- a/Main.lean
++++ b/Main.lean
+@@ -296,7 +296,8 @@ unsafe def replayFromImports (module : Name) (verbose := false) (compare := fals
+     newConstants := newConstants.insert name ci
+   let (n, env') ← replay { newConstants, verbose, compare, fuel } env
+   (Environment.ofKernelEnv env').freeRegions
+-  parts.forM fun (_, region) => region.free
++  let regions := parts.map Prod.snd
++  regions.forM fun region => region.free
+   pure n
+ 
+ unsafe def replayFromFresh (module : Name)
+@@ -385,6 +386,7 @@ unsafe def main (args : List String) : IO UInt32 := do
+   initSearchPath (← findSysroot)
+   let (flags, args) := args.partition fun s => s.startsWith "-"
+   let verbose := "-v" ∈ flags || "--verbose" ∈ flags
++  let exact := "--exact" ∈ flags
+   let fresh : Bool := "--fresh" ∈ flags
+   let compare : Bool := "--compare" ∈ flags
+   let mut fuel : Lean4Lean.FuelConfig := {}
+@@ -412,7 +414,7 @@ unsafe def main (args : List String) : IO UInt32 := do
+     let mut found := false
+     for path in (← SearchPath.findAllWithExt sp "olean") do
+       if let some m := (← searchModuleNameOfFileName path sp) then
+-        if target.isPrefixOf m then
++        if (if exact then target == m else target.isPrefixOf m) then
+           targetModules := targetModules.insert m
+           found := true
+     if not found then

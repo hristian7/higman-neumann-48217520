@@ -1,0 +1,5 @@
+lint.yml long-line check exit 1
+lint.yml whole-Mathlib-import check exit 0
+Remaining long lines: 34008
+Long lines under new module: 0
+All 34,008 long lines match the multiset of pinned upstream violations, identified by path and text.

@@ -1,0 +1,13 @@
+2026-12-02 UTC, pinned upstream checkout 02b063b67143a897f070803482691c820770501d
+bonus/replay.sh: strict compiles and axiom audits passed, including finite-to-group reduction.
+lake env lean -DautoImplicit=false -DwarningAsError=true --stdin < bonus/FiniteTranslations.lean: passed.
+bonus/replay-bounded-search.sh: exited 0 with GAP 4.14.0, SmallGrp 1.5.4 and AutPGrp 1.11.
+The replay exactly reproduced all 333 recorded group/equation rows after sorting.
+48217671: 168 nonabelian groups, 3,653,666 operation-table checks, 8,273,463,102 conjugation rejections above order 8.
+Every other candidate: all 14 groups through order 8.
+Independent repeat of abelian-sibling.py: matched the recorded output byte for byte.
+git apply --check on the data and paper patches: passed.
+git apply -R --check on the applied Lean patch: passed.
+Target.lean SHA-256: 939f6315f69dfb8242f75b37388d14c398c5555e044c9d4565c765dbef084135.
+AllFinite.lean SHA-256: ed383c00be1bf6c98eb663a205861d93120176a7b4ddda0fffcf20ca7053b6f9.
+Both hashes match the frozen pre-change inventory.

@@ -1,0 +1,18 @@
+W: Unable to read /etc/apt/apt.conf.d/80-applied-apt-retries - open (13: Permission denied)
+E: Unable to locate package gap-core
+E: Unable to locate package gap-libs
+E: Unable to locate package gap-smallgrp
+E: Unable to locate package gap-autpgrp
+a2a1ea30e20c2876e4a102389d60902e00fae4d3cb99dbb760d31b58e7c99bdb  gap-core_4.14.0-3_amd64.deb
+3d293997454cf5c4fff66ad732746704ebd596c58ea5b88876af731f641647b6  gap-libs_4.14.0-3_all.deb
+2cc47e5aadde282188c3859ba4efd9fbb927b0ae906c6bb58632ab5e93dbc793  gap-smallgrp_1.5.4-2_all.deb
+d9532c98c141b0305d6e41f7a8028341955f896f6136d6f2307d1d5700bd9c93  gap-autpgrp_1.11-1_all.deb
+8164f8754a13aa0ba1827308a402de9c5af3df93d10f03566ded2cddd37b5673  gap-gapdoc_1.6.7-1_all.deb
+/workspace/scratch/etp-gap/local/usr/lib/gap
+/workspace/scratch/etp-gap/local/usr/lib/x86_64-linux-gnu/gap
+/workspace/scratch/etp-gap/local/usr/lib/x86_64-linux-gnu/gap/gap
+/workspace/scratch/etp-gap/local/usr/share/gap
+/workspace/scratch/etp-gap/local/usr/share/gap/pkg/AutPGrp/gap
+/workspace/scratch/etp-gap/local/usr/share/gap/pkg/SmallGrp/gap
+/workspace/scratch/etp-gap/local/usr/bin/gap
+e36200e91f14ed56803d8bc3d66f99e1a5e886d7052c3f2db9738185d84abf50  libgap9_4.14.0-3_amd64.deb

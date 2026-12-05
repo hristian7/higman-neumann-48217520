@@ -1,0 +1,24 @@
+OpenHN.inner_maps_agree_mod_center uses [propext, Classical.choice, Quot.sound]
+OpenHN.candidate_twists_equal uses [propext, Classical.choice, Quot.sound]
+OpenHN.reference_of_group_isotope uses [propext, Classical.choice, Quot.sound]
+OpenHN.reference_of_bijective uses [propext, Classical.choice, Quot.sound]
+OpenHN.reference_of_finite uses [propext, Classical.choice, Quot.sound]
+OpenHN.reference_iff_left_injective_and_cube_surjective uses [propext, Classical.choice, Quot.sound]
+OpenHN.no_monotone_rows_nat uses [propext, Quot.sound]
+OpenHN.reference_of_finite_separation uses [propext, Classical.choice, Quot.sound]
+OpenHN.exists_nat_countermodel uses [propext, Classical.choice, Quot.sound]
+OpenHN.goal_of_nat uses [propext, Classical.choice, Quot.sound]
+OpenHN.reference_of_cube_identity uses []
+OpenHN.candidate_idempotent_subsingleton uses [propext]
+OpenHN.no_monotone_integer_translation uses [propext, Quot.sound]
+OpenHN.no_antitone_integer_translation uses [propext, Quot.sound]
+OpenHN.integer_translation_requirements uses []
+OpenHN.no_integer_translation_with_finite_group_image uses []
+OpenHN.candidate_additive_affine_relations uses [propext, Quot.sound]
+OpenHN.BinaryWords.sound uses [propext, Classical.choice, Quot.sound]
+OpenHN.BinaryWords.equal_maps_certificate uses [propext, Classical.choice, Quot.sound]
+OpenHN.reference_of_binary_affine uses [propext, Classical.choice, Quot.sound]
+checked 19 declarations
+checked 8 declarations
+checked 46 declarations
+checked 113 declarations

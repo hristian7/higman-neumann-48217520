@@ -1,0 +1,80 @@
+equational_theories/ManuallyProved/HigmanNeumann48217520/Target.lean: OK
+equational_theories/ManuallyProved/HigmanNeumann48217520/AllFinite.lean: OK
+Lean (version 4.29.1, x86_64-unknown-linux-gnu, commit f72c35b3f637c8c6571d353742168ab66cc22c00, Release)
+ℹ [689/725] Replayed equational_theories.ManuallyProved.HigmanNeumann48217520.AbelianElimination
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianElimination.lean:383:0: OpenHN.FiniteElimination.candidate_abelian_annihilator uses [propext, Quot.sound, Classical.choice]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianElimination.lean:384:0: OpenHN.FiniteElimination.candidate_abelian_operators uses [propext, Quot.sound, Classical.choice]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianElimination.lean:385:0: OpenHN.FiniteElimination.candidate_abelian_operators_unrestricted uses [propext, Quot.sound, Classical.choice]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianElimination.lean:386:0: OpenHN.FiniteElimination.candidate_abelian_maps_unrestricted uses [propext, Quot.sound, Classical.choice]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianElimination.lean:387:0: OpenHN.FiniteElimination.candidate_abelian_maps uses [propext, Quot.sound, Classical.choice]
+ℹ [690/725] Replayed equational_theories.ManuallyProved.HigmanNeumann48217520.AbelianEndomorphisms
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianEndomorphisms.lean:221:0: OpenHN.FiniteElimination.abelian_coefficients_of_candidate uses [propext, Quot.sound]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianEndomorphisms.lean:222:0: OpenHN.FiniteElimination.maps_eq_one_of_abelian_affine uses [propext, Quot.sound, Classical.choice]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianEndomorphisms.lean:223:0: OpenHN.FiniteElimination.reference_of_abelian_affine_with_period uses [propext, Quot.sound, Classical.choice]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianEndomorphisms.lean:225:0: OpenHN.FiniteElimination.reference_of_abelian_affine uses [propext, Quot.sound, Classical.choice]
+ℹ [827/838] Replayed equational_theories.ManuallyProved.HigmanNeumann48217520.CenterLift
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/CenterLift.lean:297:0: OpenHN.same_of_quotient_same uses [Quot.sound, propext, Classical.choice]
+ℹ [830/838] Replayed equational_theories.ManuallyProved.HigmanNeumann48217520.FiniteRows
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/FiniteRows.lean:102:0: OpenHN.finite_surjective_of_injective uses [Classical.choice, propext]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/FiniteRows.lean:103:0: OpenHN.candidate_bijective_of_finite uses [Classical.choice, propext]
+ℹ [831/838] Replayed equational_theories.ManuallyProved.HigmanNeumann48217520.IsotopeFunctions
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/IsotopeFunctions.lean:142:0: OpenHN.candidate_group_isotope_functions uses [Quot.sound, Classical.choice]
+ℹ [837/838] Built equational_theories.ManuallyProved.HigmanNeumann48217520.Reverse (2.5s)
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/Reverse.lean:60:0: 'HigmanNeumann48217520.Equation42323216_implies_Equation48217520' does not depend on any axioms
+✔ [838/838] Built equational_theories.ManuallyProved.HigmanNeumann48217520 (2.0s)
+Build completed successfully (838 jobs).
+Proof source scan passed.
+Strict compile equational_theories/Equations/Basic.lean
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/Target.lean
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/AuditPolicy.lean
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/Algebra.lean
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/InfiniteElementary.lean
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/FiniteRows.lean
+OpenHN.finite_surjective_of_injective uses [Classical.choice, propext]
+OpenHN.candidate_bijective_of_finite uses [Classical.choice, propext]
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/IsotopeFunctions.lean
+OpenHN.candidate_group_isotope_functions uses [Quot.sound, Classical.choice]
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/Isotope.lean
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/Twisted.lean
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/CenterDefs.lean
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/GroupForm.lean
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianElimination.lean
+OpenHN.FiniteElimination.candidate_abelian_annihilator uses [propext, Quot.sound, Classical.choice]
+OpenHN.FiniteElimination.candidate_abelian_operators uses [propext, Quot.sound, Classical.choice]
+OpenHN.FiniteElimination.candidate_abelian_operators_unrestricted uses [propext, Quot.sound, Classical.choice]
+OpenHN.FiniteElimination.candidate_abelian_maps_unrestricted uses [propext, Quot.sound, Classical.choice]
+OpenHN.FiniteElimination.candidate_abelian_maps uses [propext, Quot.sound, Classical.choice]
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianEndomorphisms.lean
+OpenHN.FiniteElimination.abelian_coefficients_of_candidate uses [propext, Quot.sound]
+OpenHN.FiniteElimination.maps_eq_one_of_abelian_affine uses [propext, Quot.sound, Classical.choice]
+OpenHN.FiniteElimination.reference_of_abelian_affine_with_period uses [propext, Quot.sound, Classical.choice]
+OpenHN.FiniteElimination.reference_of_abelian_affine uses [propext, Quot.sound, Classical.choice]
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/CenterLift.lean
+OpenHN.same_of_quotient_same uses [Quot.sound, propext, Classical.choice]
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/InnerGroup.lean
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/OuterGroup.lean
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/AllFinite.lean
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520/Reverse.lean
+'HigmanNeumann48217520.Equation42323216_implies_Equation48217520' does not depend on any axioms
+Strict compile equational_theories/ManuallyProved/HigmanNeumann48217520.lean
+Lean kernel replay passed.
+HigmanNeumann48217520.Finite.Equation48217520_implies_Equation42323216.{u_1} (G : Type u_1) [Magma G] [Finite G]
+  (h : Equation48217520 G) : Equation42323216 G
+'HigmanNeumann48217520.Finite.Equation48217520_implies_Equation42323216' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+HigmanNeumann48217520.Equation48217520_implies_Equation42323216_of_bijective.{u_1} (G : Type u_1) [Magma G]
+  (h : Equation48217520 G) (rows : ∀ (a : G), Function.Bijective fun x => a ◇ x)
+  (columns : ∀ (a : G), Function.Bijective fun x => x ◇ a) : Equation42323216 G
+'HigmanNeumann48217520.Equation48217520_implies_Equation42323216_of_bijective' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'HigmanNeumann48217520.candidate_iff' does not depend on any axioms
+'HigmanNeumann48217520.reference_iff' does not depend on any axioms
+HigmanNeumann48217520.Equation42323216_implies_Equation48217520.{u_1} (G : Type u_1) [Magma G]
+  (h : Equation42323216 G) : Equation48217520 G
+'HigmanNeumann48217520.Equation42323216_implies_Equation48217520' does not depend on any axioms
+/dev/shm/etp-port/upstream/equational_theories/ManuallyProved/HigmanNeumann48217520/Target.lean: OK
+/dev/shm/etp-port/upstream/equational_theories/ManuallyProved/HigmanNeumann48217520/AllFinite.lean: OK
+/workspace/scratch/etp-disk-build/equational_theories/Equations/Basic.lean: OK
+/workspace/scratch/hn-etp-submission/submission/etp-48217520/Reverse.lean: OK

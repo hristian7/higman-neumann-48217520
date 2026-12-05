@@ -1,0 +1,2 @@
+export LEAN4LEAN=/workspace/scratch/math-lab-lean4lean/.lake/build/bin/lean4lean
+bash replay_followup.sh --infinite | tee /workspace/scratch/hn-infinite/clean-replay.txt

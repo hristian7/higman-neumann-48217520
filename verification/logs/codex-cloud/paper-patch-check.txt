@@ -1,0 +1,1 @@
+Both data and paper patches apply to the pinned upstream tree.

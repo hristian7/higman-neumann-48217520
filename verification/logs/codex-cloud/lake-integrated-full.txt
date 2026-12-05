@@ -1,0 +1,1945 @@
+⚠ [4493/4584] Replayed equational_theories.Generated.FinSearch.theorems.Refutation0
+warning: equational_theories/Generated/FinSearch/theorems/Refutation0.lean:16:0: Definition `«FinSearch [[1,3,2,4,0], [4,2,0,3,1], [0,4,3,1,2], [2,1,4,0,3], [3,0,1,2,4]]»` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+⚠ [4494/4584] Replayed equational_theories.Generated.FinSearch.theorems.Refutation1
+warning: equational_theories/Generated/FinSearch/theorems/Refutation1.lean:16:0: Definition `«FinSearch [[4,2,0,3,1], [2,0,3,1,4], [0,3,1,4,2], [3,1,4,2,0], [1,4,2,0,3]]»` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+⚠ [4495/4584] Replayed equational_theories.Generated.FinSearch.theorems.Refutation2
+warning: equational_theories/Generated/FinSearch/theorems/Refutation2.lean:16:0: Definition `«FinSearch [[0,4,3,2,1], [2,1,0,4,3], [4,3,2,1,0], [1,0,4,3,2], [3,2,1,0,4]]»` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+⚠ [4496/4584] Replayed equational_theories.Generated.FinSearch.theorems.Refutation3
+warning: equational_theories/Generated/FinSearch/theorems/Refutation3.lean:16:0: Definition `«FinSearch [[3,4,1,2,0], [2,0,4,1,3], [0,1,2,3,4], [1,3,0,4,2], [4,2,3,0,1]]»` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+⚠ [4497/4584] Replayed equational_theories.Generated.FinSearch.theorems.Refutation4
+warning: equational_theories/Generated/FinSearch/theorems/Refutation4.lean:16:0: Definition `«FinSearch [[0,4,1,2,3], [3,1,0,4,2], [4,3,2,0,1], [1,2,4,3,0], [2,0,3,1,4]]»` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+⚠ [4498/4584] Replayed equational_theories.Generated.FinSearch.theorems.Refutation5
+warning: equational_theories/Generated/FinSearch/theorems/Refutation5.lean:16:0: Definition `«FinSearch [[0,3,1,4,2], [3,1,4,2,0], [1,4,2,0,3], [4,2,0,3,1], [2,0,3,1,4]]»` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+⚠ [4509/4584] Replayed equational_theories.Generated.FiniteImplicationSearch.theorems.Inverses1
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:27:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:44:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:78:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:105:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:132:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:159:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:176:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:209:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:239:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:266:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:293:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:321:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:349:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:376:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:404:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:433:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:461:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:488:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:516:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:545:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:575:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:603:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:631:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:659:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:686:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:713:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:740:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:767:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:795:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:823:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:850:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:877:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:907:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:934:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:961:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:989:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1017:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1045:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1073:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1106:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1145:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1174:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1203:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1231:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1260:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1290:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1318:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1347:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1375:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1403:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1432:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1460:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1487:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1514:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1542:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1576:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1605:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1634:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1665:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1692:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1720:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1751:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1782:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1809:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1836:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1863:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1892:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1909:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1949:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1979:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:1996:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:2048:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:2065:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:2105:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:2133:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:2161:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:2189:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:2216:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:2243:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:2270:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/Inverses1.lean:2298:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4510/4584] Replayed equational_theories.Generated.FiniteImplicationSearch.theorems.InversesManual
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/InversesManual.lean:36:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/InversesManual.lean:44:13: This simp argument is unused:
+  eq1443_implies_eq21374
+
+Hint: Omit it from the simp argument list.
+  simp only [̵e̵q̵1̵4̵4̵3̵_̵i̵m̵p̵l̵i̵e̵s̵_̵e̵q̵2̵1̵3̵7̵4̵,̵ ̵e̵q̵2̵1̵3̵7̵4̵_̵i̵m̵p̵l̵i̵e̵s̵_̵e̵q̵1̵6̵3̵0̵]̵[̲e̲q̲2̲1̲3̲7̲4̲_̲i̲m̲p̲l̲i̲e̲s̲_̲e̲q̲1̲6̲3̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/InversesManual.lean:66:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/InversesManual.lean:74:13: This simp argument is unused:
+  eq1447_implies_eq21413
+
+Hint: Omit it from the simp argument list.
+  simp only [̵e̵q̵1̵4̵4̵7̵_̵i̵m̵p̵l̵i̵e̵s̵_̵e̵q̵2̵1̵4̵1̵3̵,̵ ̵e̵q̵2̵1̵4̵1̵3̵_̵i̵m̵p̵l̵i̵e̵s̵_̵e̵q̵1̵4̵3̵1̵]̵[̲e̲q̲2̲1̲4̲1̲3̲_̲i̲m̲p̲l̲i̲e̲s̲_̲e̲q̲1̲4̲3̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/InversesManual.lean:96:12: This simp argument is unused:
+  S
+
+Hint: Omit it from the simp argument list.
+  simp ̵[̵S̵]̵
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/Generated/FiniteImplicationSearch/theorems/InversesManual.lean:104:13: This simp argument is unused:
+  eq1701_implies_eq24202
+
+Hint: Omit it from the simp argument list.
+  simp only [̵e̵q̵1̵7̵0̵1̵_̵i̵m̵p̵l̵i̵e̵s̵_̵e̵q̵2̵4̵2̵0̵2̵,̵ ̵e̵q̵2̵4̵2̵0̵2̵_̵i̵m̵p̵l̵i̵e̵s̵_̵1̵8̵8̵4̵]̵[̲e̲q̲2̲4̲2̲0̲2̲_̲i̲m̲p̲l̲i̲e̲s̲_̲1̲8̲8̲4̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4523/4584] Replayed equational_theories.Confluence
+warning: equational_theories/Confluence.lean:170:23: This simp argument is unused:
+  Everywhere
+
+Hint: Omit it from the simp argument list.
+  simp only [NF, bu,̵ ̵E̵v̵e̵r̵y̵w̵h̵e̵r̵e̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4564/4624] Replayed equational_theories.ManuallyProved.Equation1289
+warning: equational_theories/ManuallyProved/Equation1289.lean:121:71: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+warning: equational_theories/ManuallyProved/Equation1289.lean:238:71: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+⚠ [4571/4624] Replayed equational_theories.CentralGroupoids
+warning: equational_theories/CentralGroupoids.lean:30:0: Definition `_private.equational_theories.CentralGroupoids.0.MagmaA21` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+warning: equational_theories/CentralGroupoids.lean:34:0: Definition `MagmaA2` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+warning: equational_theories/CentralGroupoids.lean:42:0: Definition `MagmaA2T` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+⚠ [4572/4624] Replayed equational_theories.ManuallyProved.Equation1701
+warning: equational_theories/ManuallyProved/Equation1701.lean:59:61: This simp argument is unused:
+  Nat.mod_two_ne_zero
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sy_cong_0, sz_cong_1, N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵mod_two_ne_down_to,
+            mod_two_succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:60:12: This simp argument is unused:
+  mod_two_ne_down_to
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sy_cong_0, sz_cong_1, Nat.mod_two_ne_zero,
+            m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵,̵ ̵mod_two_succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:60:32: This simp argument is unused:
+  mod_two_succ_0_1_from
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sy_cong_0, sz_cong_1, Nat.mod_two_ne_zero,
+            mod_two_ne_down_to, m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵ ̵mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:61:14: This simp argument is unused:
+  mod_two_pred_0_1_to
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sy_cong_0, sz_cong_1, Nat.mod_two_ne_zero,
+            mod_two_ne_down_to, mod_two_succ_0_1_from, mod_two_succ_1_0_from, m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵ ̵mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:63:61: This simp argument is unused:
+  Nat.mod_two_ne_zero
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sy_cong_1, sz_cong_1, N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵mod_two_ne_down_to,
+              mod_two_succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:64:12: This simp argument is unused:
+  mod_two_ne_down_to
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sy_cong_1, sz_cong_1, Nat.mod_two_ne_zero,
+              mod_two_n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵,̵ ̵m̵o̵d̵_̵t̵w̵o̵_̵succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to,
+  ̵  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:64:32: This simp argument is unused:
+  mod_two_succ_0_1_from
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sy_cong_1, sz_cong_1, Nat.mod_two_ne_zero,
+              mod_two_ne_down_to, m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵ ̵mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:64:78: This simp argument is unused:
+  mod_two_pred_0_1_to
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sy_cong_1, sz_cong_1, Nat.mod_two_ne_zero,
+              mod_two_ne_down_to, mod_two_succ_0_1_from, mod_two_succ_1_0_from, m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:70:27: This simp argument is unused:
+  sx_cong_sz
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_s̵z̵,̵ ̵s̵x̵_̵c̵o̵n̵g̵_̵0, sy_cong_0, sz_cong_1, Nat.mod_two_ne_zero,
+             ̵ ̵mod_two_ne_down_to, mod_two_succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to,
+             ̵ ̵ ̵ ̵mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:70:72: This simp argument is unused:
+  Nat.mod_two_ne_zero
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_0, sy_cong_0, sz_cong_1, N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵mod_two_ne_down_to,
+            mod_two_succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:71:12: This simp argument is unused:
+  mod_two_ne_down_to
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_0, sy_cong_0, sz_cong_1, Nat.mod_two_ne_zero,
+             ̵ ̵mod_two_n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵,̵ ̵m̵o̵d̵_̵t̵w̵o̵_̵succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to,
+  ̵  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:71:55: This simp argument is unused:
+  mod_two_succ_1_0_from
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_0, sy_cong_0, sz_cong_1, Nat.mod_two_ne_zero,
+            mod_two_ne_down_to, mod_two_succ_0_1_from, m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵,̵ ̵mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:72:14: This simp argument is unused:
+  mod_two_pred_1_0_to
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_0, sy_cong_0, sz_cong_1, Nat.mod_two_ne_zero,
+            mod_two_ne_down_to, mod_two_succ_0_1_from, mod_two_succ_1_0_from, m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵]̵m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:74:27: This simp argument is unused:
+  sx_cong_sz
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, s̵x̵_̵c̵o̵n̵g̵_̵s̵z̵,̵ ̵sx_cong_0, sy_cong_1, sz_cong_1, Nat.mod_two_ne_zero, mod_two_ne_down_to,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲mod_two_succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:74:72: This simp argument is unused:
+  Nat.mod_two_ne_zero
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_0, sy_cong_1, sz_cong_1, N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵mod_two_ne_down_to,
+              mod_two_succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:75:12: This simp argument is unused:
+  mod_two_ne_down_to
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_0, sy_cong_1, sz_cong_1, Nat.mod_two_ne_zero,
+              mod_two_n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵,̵ ̵m̵o̵d̵_̵t̵w̵o̵_̵succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to,
+  ̵  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:75:55: This simp argument is unused:
+  mod_two_succ_1_0_from
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_0, sy_cong_1, sz_cong_1, Nat.mod_two_ne_zero,
+              mod_two_ne_down_to, mod_two_succ_0_1_from, m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵,̵ ̵mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:75:78: This simp argument is unused:
+  mod_two_pred_0_1_to
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_0, sy_cong_1, sz_cong_1, Nat.mod_two_ne_zero,
+              mod_two_ne_down_to, mod_two_succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0̵_̵1_t̵o̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:76:14: This simp argument is unused:
+  mod_two_pred_1_0_to
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_0, sy_cong_1, sz_cong_1, Nat.mod_two_ne_zero,
+              mod_two_ne_down_to, mod_two_succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:80:27: This simp argument is unused:
+  sx_cong_sz
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_s̵z̵,̵ ̵s̵x̵_̵c̵o̵n̵g̵_̵1, sy_cong_0, sz_cong_0, Nat.mod_two_ne_zero,
+             ̵ ̵mod_two_ne_down_to, mod_two_succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to,
+             ̵ ̵ ̵ ̵mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:80:72: This simp argument is unused:
+  Nat.mod_two_ne_zero
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_1, sy_cong_0, sz_cong_0, N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵mod_two_ne_down_to,
+            mod_two_succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:81:12: This simp argument is unused:
+  mod_two_ne_down_to
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_1, sy_cong_0, sz_cong_0, Nat.mod_two_ne_zero,
+             ̵ ̵mod_two_n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵,̵ ̵m̵o̵d̵_̵t̵w̵o̵_̵succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to,
+  ̵  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:81:32: This simp argument is unused:
+  mod_two_succ_0_1_from
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_1, sy_cong_0, sz_cong_0, Nat.mod_two_ne_zero,
+            mod_two_ne_down_to, m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵ ̵mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:81:78: This simp argument is unused:
+  mod_two_pred_0_1_to
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_1, sy_cong_0, sz_cong_0, Nat.mod_two_ne_zero,
+            mod_two_ne_down_to, mod_two_succ_0_1_from, mod_two_succ_1_0_from, m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:82:14: This simp argument is unused:
+  mod_two_pred_1_0_to
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_1, sy_cong_0, sz_cong_0, Nat.mod_two_ne_zero,
+            mod_two_ne_down_to, mod_two_succ_0_1_from, mod_two_succ_1_0_from, m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵]̵m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:84:27: This simp argument is unused:
+  sx_cong_sz
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, s̵x̵_̵c̵o̵n̵g̵_̵s̵z̵,̵ ̵sx_cong_1, sy_cong_1, sz_cong_0, Nat.mod_two_ne_zero, mod_two_ne_down_to,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲mod_two_succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:84:72: This simp argument is unused:
+  Nat.mod_two_ne_zero
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_1, sy_cong_1, sz_cong_0, N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵mod_two_ne_down_to,
+              mod_two_succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:85:12: This simp argument is unused:
+  mod_two_ne_down_to
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_1, sy_cong_1, sz_cong_0, Nat.mod_two_ne_zero,
+              mod_two_n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵,̵ ̵m̵o̵d̵_̵t̵w̵o̵_̵succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0_1_to,
+  ̵  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:85:32: This simp argument is unused:
+  mod_two_succ_0_1_from
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_1, sy_cong_1, sz_cong_0, Nat.mod_two_ne_zero,
+              mod_two_ne_down_to, m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵ ̵mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:85:78: This simp argument is unused:
+  mod_two_pred_0_1_to
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_8, sx_cong_sz, sx_cong_1, sy_cong_1, sz_cong_0, Nat.mod_two_ne_zero,
+              mod_two_ne_down_to, mod_two_succ_0_1_from, mod_two_succ_1_0_from, mod_two_pred_0̵_̵1_t̵o̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:92:36: This simp argument is unused:
+  Nat.mod_two_ne_zero
+
+Hint: Omit it from the simp argument list.
+  simp [sx_cong_0, ̲sy_cong_0,N̵a̵t̵.̵ ̲mod_two_ne_z̵e̵r̵o̵,̵m̵o̵d_̵t̵w̵o_̵n̵e̵_̵d̵o̵wn_to, ̲mod_two_succ_0_1_from,
+             ̵ ̵mod_two_succ_1_0_from, ̲mod_two_pred_0_1_to, ̲mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:92:56: This simp argument is unused:
+  mod_two_ne_down_to
+
+Hint: Omit it from the simp argument list.
+  simp [sx_cong_0, ̲sy_cong_0, ̲Nat.mod_two_ne_zero, ̲mod_two_n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵succ_0_1_from,
+             ̵ ̵mod_two_succ_1_0_from, ̲mod_two_pred_0_1_to, ̲mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:93:12: This simp argument is unused:
+  mod_two_succ_1_0_from
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵0̵,̵s̵y̵_̵c̵o̵n̵g̵_̵0̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲s̲y̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:93:54: This simp argument is unused:
+  mod_two_pred_1_0_to
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵0̵,̵s̵y̵_̵c̵o̵n̵g̵_̵0̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲s̲y̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:94:37: This simp argument is unused:
+  Nat.mod_two_ne_zero
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵0̵,̵s̵y̵_̵c̵o̵n̵g̵_̵0̵,̵ ̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵[̲s̲x̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲s̲y̲_̲c̲o̲n̲g̲_̲0̲,̲ mod_two_ne_down_to, mod_two_succ_0_1_from,
+            mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:94:58: This simp argument is unused:
+  mod_two_ne_down_to
+
+Hint: Omit it from the simp argument list.
+  simp [sx_cong_0, ̲sy_cong_0, Nat.mod_two_ne_zero, mod_two_n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵,̵ ̵m̵o̵d̵_̵t̵w̵o̵_̵succ_0_1_from,
+             ̵ ̵mod_two_succ_1_0_from, mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:95:12: This simp argument is unused:
+  mod_two_succ_1_0_from
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵0̵,̵s̵y̵_̵c̵o̵n̵g̵_̵0̵,̵[̲s̲x̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲s̲y̲_̲c̲o̲n̲g̲_̲0̲,̲ Nat.mod_two_ne_zero, mod_two_ne_down_to,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲mod_two_succ_0_1_from, m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵,̵ ̵mod_two_pred_0_1_to, mod_two_pred_1_0_to]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:95:56: This simp argument is unused:
+  mod_two_pred_1_0_to
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵0̵,̵s̵y̵_̵c̵o̵n̵g̵_̵0̵,̵[̲s̲x̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲s̲y̲_̲c̲o̲n̲g̲_̲0̲,̲ Nat.mod_two_ne_zero, mod_two_ne_down_to,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲mod_two_succ_0_1_from, mod_two_succ_1_0_from, m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵ ̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵]̵m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:99:15: This simp argument is unused:
+  Nat.mod_two_ne_zero
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵1̵,̵s̵y̵_̵c̵o̵n̵g̵_̵0̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲s̲y̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:99:35: This simp argument is unused:
+  mod_two_ne_down_to
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵1̵,̵s̵y̵_̵c̵o̵n̵g̵_̵0̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲s̲y̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:100:15: This simp argument is unused:
+  mod_two_succ_0_1_from
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵1̵,̵s̵y̵_̵c̵o̵n̵g̵_̵0̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲s̲y̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:101:15: This simp argument is unused:
+  mod_two_pred_0_1_to
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵1̵,̵s̵y̵_̵c̵o̵n̵g̵_̵0̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲s̲y̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:101:35: This simp argument is unused:
+  mod_two_pred_1_0_to
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵1̵,̵s̵y̵_̵c̵o̵n̵g̵_̵0̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲s̲y̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:105:15: This simp argument is unused:
+  Nat.mod_two_ne_zero
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵1̵,̵s̵y̵_̵c̵o̵n̵g̵_̵1̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲s̲y̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:105:35: This simp argument is unused:
+  mod_two_ne_down_to
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵1̵,̵s̵y̵_̵c̵o̵n̵g̵_̵1̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲s̲y̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:106:15: This simp argument is unused:
+  mod_two_succ_0_1_from
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵1̵,̵s̵y̵_̵c̵o̵n̵g̵_̵1̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲s̲y̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:107:15: This simp argument is unused:
+  mod_two_pred_0_1_to
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵1̵,̵s̵y̵_̵c̵o̵n̵g̵_̵1̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲s̲y̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:115:15: This simp argument is unused:
+  Nat.mod_two_ne_zero
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵0̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:115:35: This simp argument is unused:
+  mod_two_ne_down_to
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵0̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:116:37: This simp argument is unused:
+  mod_two_succ_1_0_from
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵0̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:117:35: This simp argument is unused:
+  mod_two_pred_1_0_to
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵0̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:121:15: This simp argument is unused:
+  Nat.mod_two_ne_zero
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵1̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:121:35: This simp argument is unused:
+  mod_two_ne_down_to
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵1̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:122:15: This simp argument is unused:
+  mod_two_succ_0_1_from
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵1̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:123:15: This simp argument is unused:
+  mod_two_pred_0_1_to
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵1̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲1̲_̲0̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:123:35: This simp argument is unused:
+  mod_two_pred_1_0_to
+
+Hint: Omit it from the simp argument list.
+  simp [̵s̵x̵_̵c̵o̵n̵g̵_̵1̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵N̵a̵t̵.̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵z̵e̵r̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵n̵e̵_̵d̵o̵w̵n̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵0̵_̵1̵_̵f̵r̵o̵m̵,̵m̵o̵d̵_̵t̵w̵o̵_̵s̵u̵c̵c̵_̵1̵_̵0̵_̵f̵r̵o̵m̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵0̵_̵1̵_̵t̵o̵,̵m̵o̵d̵_̵t̵w̵o̵_̵p̵r̵e̵d̵_̵1̵_̵0̵_̵t̵o̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵]̵[̲s̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲N̲a̲t̲.̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲z̲e̲r̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲n̲e̲_̲d̲o̲w̲n̲_̲t̲o̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲0̲_̲1̲_̲f̲r̲o̲m̲,̲
+  ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲s̲u̲c̲c̲_̲1̲_̲0̲_̲f̲r̲o̲m̲,̲ ̲m̲o̲d̲_̲t̲w̲o̲_̲p̲r̲e̲d̲_̲0̲_̲1̲_̲t̲o̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:178:18: This simp argument is unused:
+  x_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵0̵,̵x̵1̵_̵c̵o̵n̵g̵_̵1̵,̵z̵o̵_̵c̵o̵n̵g̵_̵0̵]̵[̲x̲1̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:180:18: This simp argument is unused:
+  x_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵0̵,̵x̵3̵_̵c̵o̵n̵g̵_̵1̵,̵z̵o̵_̵c̵o̵n̵g̵_̵1̵]̵[̲x̲3̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:187:18: This simp argument is unused:
+  x_cong_1
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵1̵,̵z̵o̵_̵c̵o̵n̵g̵_̵0̵,̵x̵1̵_̵c̵o̵n̵g̵_̵0̵,̵x̵3̵_̵c̵o̵n̵g̵_̵0̵]̵[̲z̲o̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲x̲1̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲x̲3̲_̲c̲o̲n̲g̲_̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:189:18: This simp argument is unused:
+  x_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵0̵,̵x̵1̵_̵c̵o̵n̵g̵_̵0̵,̵x̵3̵_̵c̵o̵n̵g̵_̵0̵,̵z̵o̵_̵c̵o̵n̵g̵_̵1̵]̵[̲x̲1̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲x̲3̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:197:18: This simp argument is unused:
+  x_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵0̵,̵x̵1̵_̵c̵o̵n̵g̵_̵1̵,̵x̵3̵_̵c̵o̵n̵g̵_̵1̵,̵z̵o̵_̵c̵o̵n̵g̵_̵0̵]̵[̲x̲1̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲x̲3̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:199:18: This simp argument is unused:
+  x_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵0̵,̵x̵1̵_̵c̵o̵n̵g̵_̵1̵,̵x̵3̵_̵c̵o̵n̵g̵_̵1̵,̵z̵o̵_̵c̵o̵n̵g̵_̵1̵]̵[̲x̲1̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲x̲3̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:206:18: This simp argument is unused:
+  x_cong_1
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵1̵,̵z̵o̵_̵c̵o̵n̵g̵_̵0̵,̵x̵1̵_̵c̵o̵n̵g̵_̵0̵,̵x̵3̵_̵c̵o̵n̵g̵_̵0̵]̵[̲z̲o̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲x̲1̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲x̲3̲_̲c̲o̲n̲g̲_̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:208:18: This simp argument is unused:
+  x_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵0̵,̵x̵1̵_̵c̵o̵n̵g̵_̵0̵,̵x̵3̵_̵c̵o̵n̵g̵_̵0̵,̵z̵o̵_̵c̵o̵n̵g̵_̵1̵]̵[̲x̲1̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲x̲3̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:208:37: This simp argument is unused:
+  x3_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵0̵,̵x̵1̵_̵c̵o̵n̵g̵_̵0̵,̵x̵3̵_̵c̵o̵n̵g̵_̵0̵,̵z̵o̵_̵c̵o̵n̵g̵_̵1̵]̵[̲x̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲x̲1̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:218:20: This simp argument is unused:
+  x_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵0̵,̵x̵1̵_̵c̵o̵n̵g̵_̵1̵,̵x̵3̵_̵c̵o̵n̵g̵_̵1̵,̵z̵o̵_̵c̵o̵n̵g̵_̵0̵]̵[̲x̲1̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲x̲3̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:218:39: This simp argument is unused:
+  x3_cong_1
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵0̵,̵x̵1̵_̵c̵o̵n̵g̵_̵1̵,̵x̵3̵_̵c̵o̵n̵g̵_̵1̵,̵z̵o̵_̵c̵o̵n̵g̵_̵0̵]̵[̲x̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲x̲1̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:220:20: This simp argument is unused:
+  x_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵0̵,̵x̵1̵_̵c̵o̵n̵g̵_̵1̵,̵x̵3̵_̵c̵o̵n̵g̵_̵1̵,̵z̵o̵_̵c̵o̵n̵g̵_̵1̵]̵[̲x̲1̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲x̲3̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:224:20: This simp argument is unused:
+  x_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵0̵,̵x̵1̵_̵c̵o̵n̵g̵_̵1̵,̵x̵3̵_̵c̵o̵n̵g̵_̵1̵,̵z̵o̵_̵c̵o̵n̵g̵_̵0̵]̵[̲x̲1̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲x̲3̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:224:39: This simp argument is unused:
+  x3_cong_1
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵0̵,̵x̵1̵_̵c̵o̵n̵g̵_̵1̵,̵x̵3̵_̵c̵o̵n̵g̵_̵1̵,̵z̵o̵_̵c̵o̵n̵g̵_̵0̵]̵[̲x̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲x̲1̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:226:20: This simp argument is unused:
+  x_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵0̵,̵x̵1̵_̵c̵o̵n̵g̵_̵1̵,̵x̵3̵_̵c̵o̵n̵g̵_̵1̵,̵z̵o̵_̵c̵o̵n̵g̵_̵1̵]̵[̲x̲1̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲x̲3̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:233:27: This simp argument is unused:
+  x1_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [y_cong_0,̵x̵1̵_̵c̵o̵n̵g̵_̵0̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:235:20: This simp argument is unused:
+  x_cong_1
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵1̵,̵x̵1̵_̵c̵o̵n̵g̵_̵0̵,̵x̵3̵_̵c̵o̵n̵g̵_̵0̵,̵z̵o̵_̵c̵o̵n̵g̵_̵0̵]̵[̲x̲1̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲x̲3̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:237:20: This simp argument is unused:
+  x_cong_1
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵1̵,̵x̵1̵_̵c̵o̵n̵g̵_̵0̵,̵x̵3̵_̵c̵o̵n̵g̵_̵0̵,̵z̵o̵_̵c̵o̵n̵g̵_̵1̵]̵[̲x̲1̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲x̲3̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:239:27: This simp argument is unused:
+  x3_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [y_cong_1,̵x̵3̵_̵c̵o̵n̵g̵_̵0̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:241:20: This simp argument is unused:
+  x_cong_1
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵1̵,̵x̵1̵_̵c̵o̵n̵g̵_̵0̵,̵x̵3̵_̵c̵o̵n̵g̵_̵0̵,̵z̵o̵_̵c̵o̵n̵g̵_̵0̵]̵[̲x̲1̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲x̲3̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲0̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:243:20: This simp argument is unused:
+  x_cong_1
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵1̵,̵x̵1̵_̵c̵o̵n̵g̵_̵0̵,̵x̵3̵_̵c̵o̵n̵g̵_̵0̵,̵z̵o̵_̵c̵o̵n̵g̵_̵1̵]̵[̲x̲1̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲x̲3̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:243:39: This simp argument is unused:
+  x3_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [̵x̵_̵c̵o̵n̵g̵_̵1̵,̵x̵1̵_̵c̵o̵n̵g̵_̵0̵,̵x̵3̵_̵c̵o̵n̵g̵_̵0̵,̵z̵o̵_̵c̵o̵n̵g̵_̵1̵]̵[̲x̲_̲c̲o̲n̲g̲_̲1̲,̲ ̲x̲1̲_̲c̲o̲n̲g̲_̲0̲,̲ ̲z̲o̲_̲c̲o̲n̲g̲_̲1̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:252:39: This simp argument is unused:
+  magN
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation3253, not_forall, m̵a̵g̵N̵,̵ ̵op]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:252:45: This simp argument is unused:
+  op
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation3253, not_forall, magN,̵ ̵o̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:328:67: This simp argument is unused:
+  x4_cong_1
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_4587, x5_cong_0, y5_cong_0, z5_cong_1, x4̵_̵c̵o̵n̵g̵_̵1̵,̵ ̵x̵6_cong_1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:334:67: This simp argument is unused:
+  x4_cong_0
+
+Hint: Omit it from the simp argument list.
+  simp [op_1701_4587, x5_cong_1, y5_cong_0, z5_cong_0, x4̵_̵c̵o̵n̵g̵_̵0̵,̵ ̵x̵6_cong_0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:390:39: This simp argument is unused:
+  magN
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation4587, not_forall, m̵a̵g̵N̵,̵ ̵op_1701_4587]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1701.lean:390:45: This simp argument is unused:
+  op_1701_4587
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation4587, not_forall, magN,̵ ̵o̵p̵_̵1̵7̵0̵1̵_̵4̵5̵8̵7̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4573/4624] Replayed equational_theories.ManuallyProved.Equation1722
+warning: equational_theories/ManuallyProved/Equation1722.lean:146:71: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+warning: equational_theories/ManuallyProved/Equation1722.lean:261:71: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+⚠ [4576/4624] Replayed equational_theories.ManuallyProved.Equation3308
+warning: equational_theories/ManuallyProved/Equation3308.lean:171:71: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+warning: equational_theories/ManuallyProved/Equation3308.lean:390:71: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+warning: equational_theories/ManuallyProved/Equation3308.lean:562:71: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+⚠ [4578/4624] Replayed equational_theories.ManuallyProved.Equation3342
+warning: equational_theories/ManuallyProved/Equation3342.lean:82:61: This simp argument is unused:
+  hpgt
+
+Hint: Omit it from the simp argument list.
+  simp only [Function.iterate_succ, Function.comp_apply,̵ ̵h̵p̵g̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4580/4624] Replayed equational_theories.Confluence3
+warning: equational_theories/Confluence3.lean:64:52: This simp argument is unused:
+  exists_eq'
+
+Hint: Omit it from the simp argument list.
+  simp_all only [Fork.injEq, not_exists, not_and, e̵x̵i̵s̵t̵s̵_̵e̵q̵'̵,̵ ̵not_true_eq_false]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4583/4624] Replayed equational_theories.ManuallyProved.Equation1526
+warning: equational_theories/ManuallyProved/Equation1526.lean:67:13: This simp argument is unused:
+  old
+
+Hint: Omit it from the simp argument list.
+  simp only [o̵l̵d̵,̵ ̵Finset.mem_biUnion, Set.Finite.mem_toFinset, Set.mem_setOf_eq, Prod.exists]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1526.lean:191:8: This simp argument is unused:
+  mul_right_inj
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          m̵u̵l̵_̵r̵i̵g̵h̵t̵_̵i̵n̵j̵,̵ ̵and_self, Prod.exists, exists_and_right, exists_eq_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1526.lean:191:23: This simp argument is unused:
+  and_self
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          mul_right_inj, a̵n̵d̵_̵s̵e̵l̵f̵,̵ ̵Prod.exists, exists_and_right, exists_eq_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1526.lean:191:33: This simp argument is unused:
+  Prod.exists
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          mul_right_inj, and_self, P̵r̵o̵d̵.̵exists,̵ ̵e̵x̵i̵s̵t̵s̵_and_right, exists_eq_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1526.lean:191:46: This simp argument is unused:
+  exists_and_right
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          mul_right_inj, and_self, Prod.exists, exists_a̵n̵d̵_̵r̵i̵g̵h̵t̵,̵ ̵ex̵i̵s̵t̵s̵_̵e̵q_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1526.lean:191:64: This simp argument is unused:
+  exists_eq_right
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          mul_right_inj, and_self, Prod.exists, exists_and_right,̵ ̵e̵x̵i̵s̵t̵s̵_̵e̵q̵_̵r̵i̵g̵h̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1526.lean:215:29: This simp argument is unused:
+  Prod.forall
+
+Hint: Omit it from the simp argument list.
+  simp only [Subtype.exists,̵ ̵P̵r̵o̵d̵.̵f̵o̵r̵a̵l̵l̵] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4591/4624] Replayed equational_theories.ManuallyProved.Equation1729.ExtensionTheorem
+warning: equational_theories/ManuallyProved/Equation1729/ExtensionTheorem.lean:105:50: This simp argument is unused:
+  Sum.inl.injEq
+
+Hint: Omit it from the simp argument list.
+  simp [E.axiom_5, E.axiom_6, S̵u̵m̵.̵i̵n̵l̵.̵i̵n̵j̵E̵q̵,̵ ̵← E.left_map_SM]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1729/ExtensionTheorem.lean:112:44: This simp argument is unused:
+  hxy'
+
+Hint: Omit it from the simp argument list.
+  simp_all [h̵x̵y̵'̵,̵ ̵E.axiom_5]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4595/4624] Replayed equational_theories.ManuallyProved.Equation1729.MagmaConstruction
+warning: equational_theories/ManuallyProved/Equation1729/MagmaConstruction.lean:55:0: Definition `Eq1729.TrivialPartialSolution` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+⚠ [4597/4624] Replayed equational_theories.ManuallyProved.Equation917
+warning: equational_theories/ManuallyProved/Equation917.lean:64:13: This simp argument is unused:
+  old
+
+Hint: Omit it from the simp argument list.
+  simp only [o̵l̵d̵,̵ ̵Finset.mem_biUnion, Set.Finite.mem_toFinset, Set.mem_setOf_eq, Prod.exists]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation917.lean:192:84: This simp argument is unused:
+  mul_left_inj
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_l̵e̵f̵t̵_̵i̵n̵j̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵m̵u̵l̵_̵right_inj,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲and_self, Prod.exists, exists_and_right, exists_eq_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation917.lean:193:8: This simp argument is unused:
+  mul_right_inj
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          m̵u̵l̵_̵r̵i̵g̵h̵t̵_̵i̵n̵j̵,̵ ̵and_self, Prod.exists, exists_and_right, exists_eq_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation917.lean:193:23: This simp argument is unused:
+  and_self
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          mul_right_inj, a̵n̵d̵_̵s̵e̵l̵f̵,̵ ̵Prod.exists, exists_and_right, exists_eq_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation917.lean:193:33: This simp argument is unused:
+  Prod.exists
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          mul_right_inj, and_self, P̵r̵o̵d̵.̵exists,̵ ̵e̵x̵i̵s̵t̵s̵_and_right, exists_eq_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation917.lean:193:46: This simp argument is unused:
+  exists_and_right
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          mul_right_inj, and_self, Prod.exists, exists_a̵n̵d̵_̵r̵i̵g̵h̵t̵,̵ ̵ex̵i̵s̵t̵s̵_̵e̵q_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation917.lean:193:64: This simp argument is unused:
+  exists_eq_right
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          mul_right_inj, and_self, Prod.exists, exists_and_right,̵ ̵e̵x̵i̵s̵t̵s̵_̵e̵q̵_̵r̵i̵g̵h̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation917.lean:218:29: This simp argument is unused:
+  Prod.forall
+
+Hint: Omit it from the simp argument list.
+  simp only [Subtype.exists,̵ ̵P̵r̵o̵d̵.̵f̵o̵r̵a̵l̵l̵] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4607/4624] Replayed equational_theories.ManuallyProved.Equation1516
+warning: equational_theories/ManuallyProved/Equation1516.lean:300:66: `Option.iget` has been deprecated: Use `Option.get!` (which will panic on `none`) or `Option.getD` (which takes an explicit default value).
+warning: equational_theories/ManuallyProved/Equation1516.lean:303:85: `Option.iget` has been deprecated: Use `Option.get!` (which will panic on `none`) or `Option.getD` (which takes an explicit default value).
+warning: equational_theories/ManuallyProved/Equation1516.lean:303:111: `Option.iget` has been deprecated: Use `Option.get!` (which will panic on `none`) or `Option.getD` (which takes an explicit default value).
+warning: equational_theories/ManuallyProved/Equation1516.lean:305:10: `Option.iget_mem` has been deprecated: Use `Option.get` with proof of `isSome`.
+warning: equational_theories/ManuallyProved/Equation1516.lean:308:10: `Option.iget_mem` has been deprecated: Use `Option.get` with proof of `isSome`.
+warning: equational_theories/ManuallyProved/Equation1516.lean:1205:37: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+warning: equational_theories/ManuallyProved/Equation1516.lean:1682:27: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+warning: equational_theories/ManuallyProved/Equation1516.lean:1916:43: This simp argument is unused:
+  exists_eq_right
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.mem_image, Prod.exists,̵ ̵e̵x̵i̵s̵t̵s̵_̵e̵q̵_̵r̵i̵g̵h̵t̵] at ha
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1516.lean:1920:43: This simp argument is unused:
+  exists_eq_right
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.mem_image, Prod.exists,̵ ̵e̵x̵i̵s̵t̵s̵_̵e̵q̵_̵r̵i̵g̵h̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1516.lean:1928:31: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+warning: equational_theories/ManuallyProved/Equation1516.lean:1929:30: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+warning: equational_theories/ManuallyProved/Equation1516.lean:1937:31: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+warning: equational_theories/ManuallyProved/Equation1516.lean:1938:30: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+⚠ [4608/4624] Replayed equational_theories.ManuallyProved.Equation1661
+warning: equational_theories/ManuallyProved/Equation1661.lean:100:40: This simp argument is unused:
+  y4e
+
+Hint: Omit it from the simp argument list.
+  simp [op_1661_1657, y5o', n5eo, y4̵e̵,̵ ̵y̵6e, delta_right_odd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:212:14: This simp argument is unused:
+  op_1661_1657
+
+Hint: Omit it from the simp argument list.
+  simp [o̵p̵_̵1̵6̵6̵1̵_̵1̵6̵5̵7̵,̵hxy67]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:311:27: This simp argument is unused:
+  hxy5
+
+Hint: Omit it from the simp argument list.
+  simp [̵o̵p̵_̵1̵6̵6̵1̵_̵1̵6̵5̵7̵,̵h̵x̵y̵5̵,̵h̵x̵y̵4̵5̵]̵[̲o̲p̲_̲1̲6̲6̲1̲_̲1̲6̲5̲7̲,̲ ̲h̲x̲y̲4̲5̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:338:27: This simp argument is unused:
+  hxy5
+
+Hint: Omit it from the simp argument list.
+  simp [̵o̵p̵_̵1̵6̵6̵1̵_̵1̵6̵5̵7̵,̵h̵x̵y̵5̵,̵h̵x̵y̵4̵5̵]̵[̲o̲p̲_̲1̲6̲6̲1̲_̲1̲6̲5̲7̲,̲ ̲h̲x̲y̲4̲5̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:405:29: This simp argument is unused:
+  magN
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, m̵a̵g̵N̵,̵ ̵op]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:405:35: This simp argument is unused:
+  op
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, magN,̵ ̵o̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:426:29: This simp argument is unused:
+  magN
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, m̵a̵g̵N̵,̵ ̵op]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:426:35: This simp argument is unused:
+  op
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, magN,̵ ̵o̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:447:29: This simp argument is unused:
+  magN
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, m̵a̵g̵N̵,̵ ̵op]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:447:35: This simp argument is unused:
+  op
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, magN,̵ ̵o̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:489:29: This simp argument is unused:
+  magN
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, m̵a̵g̵N̵,̵ ̵op]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:489:35: This simp argument is unused:
+  op
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, magN,̵ ̵o̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:531:28: This simp argument is unused:
+  magN
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661,m̵a̵g̵N̵,̵ op]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:531:34: This simp argument is unused:
+  op
+
+Hint: Omit it from the simp argument list.
+  simp only [̵E̵q̵u̵a̵t̵i̵o̵n̵1̵6̵6̵1̵,̵m̵a̵g̵N̵,̵ ̵o̵p̵]̵[̲E̲q̲u̲a̲t̲i̲o̲n̲1̲6̲6̲1̲,̲ ̲m̲a̲g̲N̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:552:29: This simp argument is unused:
+  magN
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, m̵a̵g̵N̵,̵ ̵op]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:552:35: This simp argument is unused:
+  op
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, magN,̵ ̵o̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:573:29: This simp argument is unused:
+  magN
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, m̵a̵g̵N̵,̵ ̵op]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:573:35: This simp argument is unused:
+  op
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, magN,̵ ̵o̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:594:29: This simp argument is unused:
+  magN
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, m̵a̵g̵N̵,̵ ̵op]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:594:35: This simp argument is unused:
+  op
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, magN,̵ ̵o̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:615:29: This simp argument is unused:
+  magN
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, m̵a̵g̵N̵,̵ ̵op]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:615:35: This simp argument is unused:
+  op
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, magN,̵ ̵o̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:636:29: This simp argument is unused:
+  magN
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, m̵a̵g̵N̵,̵ ̵op]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1661.lean:636:35: This simp argument is unused:
+  op
+
+Hint: Omit it from the simp argument list.
+  simp only [Equation1661, magN,̵ ̵o̵p̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4609/4624] Replayed equational_theories.ManuallyProved.Equation73
+warning: equational_theories/ManuallyProved/Equation73.lean:66:13: This simp argument is unused:
+  old
+
+Hint: Omit it from the simp argument list.
+  simp only [o̵l̵d̵,̵ ̵Finset.mem_biUnion, Set.Finite.mem_toFinset, Set.mem_setOf_eq, Prod.exists]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation73.lean:181:84: This simp argument is unused:
+  mul_left_inj
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_l̵e̵f̵t̵_̵i̵n̵j̵,̵
+  ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵ ̵m̵u̵l̵_̵right_inj,
+  ̲  ̲ ̲ ̲ ̲ ̲ ̲ ̲and_self, Prod.exists, exists_and_right, exists_eq_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation73.lean:182:8: This simp argument is unused:
+  mul_right_inj
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          m̵u̵l̵_̵r̵i̵g̵h̵t̵_̵i̵n̵j̵,̵ ̵and_self, Prod.exists, exists_and_right, exists_eq_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation73.lean:182:23: This simp argument is unused:
+  and_self
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          mul_right_inj, a̵n̵d̵_̵s̵e̵l̵f̵,̵ ̵Prod.exists, exists_and_right, exists_eq_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation73.lean:182:33: This simp argument is unused:
+  Prod.exists
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          mul_right_inj, and_self, P̵r̵o̵d̵.̵exists,̵ ̵e̵x̵i̵s̵t̵s̵_and_right, exists_eq_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation73.lean:182:46: This simp argument is unused:
+  exists_and_right
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          mul_right_inj, and_self, Prod.exists, exists_a̵n̵d̵_̵r̵i̵g̵h̵t̵,̵ ̵ex̵i̵s̵t̵s̵_̵e̵q_right]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation73.lean:182:64: This simp argument is unused:
+  exists_eq_right
+
+Hint: Omit it from the simp argument list.
+  simp only [Set.fmap_eq_image, Set.mem_image, Set.mem_setOf_eq, Prod.mk.injEq, mul_left_inj,
+          mul_right_inj, and_self, Prod.exists, exists_and_right,̵ ̵e̵x̵i̵s̵t̵s̵_̵e̵q̵_̵r̵i̵g̵h̵t̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation73.lean:206:29: This simp argument is unused:
+  Prod.forall
+
+Hint: Omit it from the simp argument list.
+  simp only [Subtype.exists,̵ ̵P̵r̵o̵d̵.̵f̵o̵r̵a̵l̵l̵] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [4735/4794] Replayed equational_theories.ManuallyProved.Equation713
+warning: equational_theories/ManuallyProved/Equation713.lean:105:71: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+warning: equational_theories/ManuallyProved/Equation713.lean:208:71: `Finset.toSet` has been deprecated: Use `SetLike.coe` instead
+
+Note: The updated constant has a different type:
+  {A : Type u_1} → {B : outParam (Type u_2)} → [self : SetLike A B] → A → Set B
+instead of
+  {α : Type u_1} → Finset α → Set α
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.toSet` to `SetLike.coe x`).
+⚠ [4742/4794] Replayed equational_theories.Z3Counterexamples
+warning: equational_theories/Z3Counterexamples.lean:38:0: Definition `Z3Counterexamples.Magma834_10` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+warning: equational_theories/Z3Counterexamples.lean:48:0: Definition `Z3Counterexamples.Magma_2702_25` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+warning: equational_theories/Z3Counterexamples.lean:66:0: Definition `Z3Counterexamples.Magma_1460_3050` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+warning: equational_theories/Z3Counterexamples.lean:74:0: Definition `Z3Counterexamples.Magma_2227_411` of class type must be marked with `@[reducible]` or `@[implicit_reducible]`
+⚠ [4748/4794] Replayed equational_theories.ManuallyProved.Equation1518
+warning: equational_theories/ManuallyProved/Equation1518.lean:66:13: This simp argument is unused:
+  old
+
+Hint: Omit it from the simp argument list.
+  simp only [o̵l̵d̵,̵ ̵Finset.mem_biUnion, Set.Finite.mem_toFinset, Set.mem_setOf_eq, Prod.exists]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: equational_theories/ManuallyProved/Equation1518.lean:222:29: This simp argument is unused:
+  Prod.forall
+
+Hint: Omit it from the simp argument list.
+  simp only [Subtype.exists,̵ ̵P̵r̵o̵d̵.̵f̵o̵r̵a̵l̵l̵] at h3
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [4766/4794] Replayed equational_theories.ManuallyProved.HigmanNeumann48217520.AbelianElimination
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianElimination.lean:383:0: OpenHN.FiniteElimination.candidate_abelian_annihilator uses [propext, Quot.sound, Classical.choice]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianElimination.lean:384:0: OpenHN.FiniteElimination.candidate_abelian_operators uses [propext, Quot.sound, Classical.choice]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianElimination.lean:385:0: OpenHN.FiniteElimination.candidate_abelian_operators_unrestricted uses [propext, Quot.sound, Classical.choice]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianElimination.lean:386:0: OpenHN.FiniteElimination.candidate_abelian_maps_unrestricted uses [propext, Quot.sound, Classical.choice]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianElimination.lean:387:0: OpenHN.FiniteElimination.candidate_abelian_maps uses [propext, Quot.sound, Classical.choice]
+ℹ [4767/4794] Replayed equational_theories.ManuallyProved.HigmanNeumann48217520.AbelianEndomorphisms
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianEndomorphisms.lean:221:0: OpenHN.FiniteElimination.abelian_coefficients_of_candidate uses [propext, Quot.sound]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianEndomorphisms.lean:222:0: OpenHN.FiniteElimination.maps_eq_one_of_abelian_affine uses [propext, Quot.sound, Classical.choice]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianEndomorphisms.lean:223:0: OpenHN.FiniteElimination.reference_of_abelian_affine_with_period uses [propext, Quot.sound, Classical.choice]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/AbelianEndomorphisms.lean:225:0: OpenHN.FiniteElimination.reference_of_abelian_affine uses [propext, Quot.sound, Classical.choice]
+ℹ [4770/4794] Replayed equational_theories.ManuallyProved.HigmanNeumann48217520.FiniteRows
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/FiniteRows.lean:102:0: OpenHN.finite_surjective_of_injective uses [Classical.choice, propext]
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/FiniteRows.lean:103:0: OpenHN.candidate_bijective_of_finite uses [Classical.choice, propext]
+ℹ [4771/4794] Replayed equational_theories.ManuallyProved.HigmanNeumann48217520.Reverse
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/Reverse.lean:60:0: 'HigmanNeumann48217520.Equation42323216_implies_Equation48217520' does not depend on any axioms
+⚠ [4773/4794] Replayed equational_theories.Obelix
+warning: equational_theories/Obelix.lean:3:7: 'Mathlib.Computability.Primrec' has been deprecated: please replace this import by
+
+import Mathlib.Computability.Primrec.List
+
+
+Note: This linter can be disabled with `set_option linter.deprecated.module false`
+ℹ [4786/4794] Replayed equational_theories.ManuallyProved.HigmanNeumann48217520.CenterLift
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/CenterLift.lean:297:0: OpenHN.same_of_quotient_same uses [Quot.sound, propext, Classical.choice]
+ℹ [4787/4794] Replayed equational_theories.ManuallyProved.HigmanNeumann48217520.IsotopeFunctions
+info: equational_theories/ManuallyProved/HigmanNeumann48217520/IsotopeFunctions.lean:142:0: OpenHN.candidate_group_isotope_functions uses [Quot.sound, Classical.choice]
+✔ [4793/4794] Built equational_theories (5.9s)
+Build completed successfully (4794 jobs).
+Integrated full build exit status: 0

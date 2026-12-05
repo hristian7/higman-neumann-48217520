@@ -1,0 +1,5 @@
+ETP scripts/find_equation_id.py at commit 02b063b, run on 2026-12-05 with Windows Python 3.10.2.
+sympy was unavailable, so binomial, catalan and bell came from local stand-ins (math.comb, the Catalan formula and the Bell triangle), checked on n = 0..5.
+
+The equation 'x = y ◇ ((((x ◇ x) ◇ x) ◇ ((y ◇ z) ◇ y)) ◇ (z ◇ y))' is Equation 48217520: x = y ◇ ((((x ◇ x) ◇ x) ◇ ((y ◇ z) ◇ y)) ◇ (z ◇ y))
+The equation 'x = y ◇ ((((y ◇ y) ◇ x) ◇ z) ◇ (((y ◇ y) ◇ y) ◇ z))' is Equation 42323216: x = y ◇ ((((y ◇ y) ◇ x) ◇ z) ◇ (((y ◇ y) ◇ y) ◇ z))

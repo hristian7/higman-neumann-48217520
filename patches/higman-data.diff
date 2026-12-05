@@ -1,0 +1,11 @@
+--- a/data/Higman-Neumann.json
++++ b/data/Higman-Neumann.json
+@@ -18,7 +18,7 @@
+   {"id" : 44446361, "law" : "x = y ◇ ((((z ◇ z) ◇ x) ◇ (w ◇ y)) ◇ ((y ◇ y) ◇ w))", "parent" : 44446458, "class" : "HN-equivalent"},
+   {"id" : 44446423, "law" : "x = y ◇ ((((z ◇ z) ◇ x) ◇ (w ◇ y)) ◇ ((w ◇ w) ◇ w))", "parent" : 44446458, "class" : "HN-equivalent"},
+   {"id" : 44446458, "law" : "x = y ◇ ((((z ◇ z) ◇ x) ◇ (w ◇ y)) ◇ ((u ◇ u) ◇ w))", "parent" : 44446458, "class" : "HN-equivalent"},
+-  {"id" : 48217520, "law" : "x = y ◇ ((((x ◇ x) ◇ x) ◇ ((y ◇ z) ◇ y)) ◇ (z ◇ y))", "parent" : 48273989, "class" : "unknown-candidate"},
++  {"id" : 48217520, "law" : "x = y ◇ ((((x ◇ x) ◇ x) ◇ ((y ◇ z) ◇ y)) ◇ (z ◇ y))", "parent" : 48273989, "class" : "finite-equivalent"},
+   {"id" : 48217671, "law" : "x = y ◇ ((((x ◇ x) ◇ x) ◇ ((z ◇ y) ◇ y)) ◇ (y ◇ z))", "parent" : 48273989, "class" : "unknown-candidate"},
+   {"id" : 48217845, "law" : "x = y ◇ ((((x ◇ x) ◇ x) ◇ ((z ◇ w) ◇ y)) ◇ (w ◇ z))", "parent" : 48273989, "class" : "HN-equivalent"},
+   {"id" : 48272890, "law" : "x = y ◇ ((((z ◇ z) ◇ x) ◇ ((y ◇ w) ◇ y)) ◇ (w ◇ y))", "parent" : 48273989, "class" : "HN-equivalent"},
