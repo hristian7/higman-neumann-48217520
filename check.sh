@@ -42,7 +42,7 @@ git -C "$etp" checkout -q --detach FETCH_HEAD
 git -C "$etp" reset -q --hard "$upstream"
 git -C "$etp" clean -qfd -e .lake
 git -C "$etp" apply "$here/patches/lean.diff"
-git -C "$etp" apply --check "$here/patches/higman-data.diff" "$here/patches/higman-paper.diff"
+git -C "$etp" apply --check "$here/patches/higman-data.diff"
 echo "Patches apply cleanly to $upstream."
 # The browsable copy in ./lean must match what the patch installs.
 diff -r "$here/lean/HigmanNeumann48217520" "$etp/equational_theories/ManuallyProved/HigmanNeumann48217520"

@@ -1,4 +1,4 @@
-Transcribed from `journalctl -k` output shown during the session on 2026-12-04, after the first
+Transcribed from `journalctl -k` output shown on screen on 2026-12-04, after the first
 kernel replay (leanchecker) stopped. The system journal did not persist across the restart that
 followed, so this line cannot be regenerated. The host name is replaced with "host".
 

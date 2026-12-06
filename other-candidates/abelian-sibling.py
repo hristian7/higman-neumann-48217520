@@ -1,7 +1,7 @@
 """Exhaustive search in elementary abelian groups, by rational canonical forms.
 
-The accompanying note proves why the three first-order coefficients then
-cover all abelian p-groups with the same bound on order.
+other-candidates/README.md sketches why the three first-order coefficients then
+cover all abelian p-groups with the same bound on order (not formalized).
 """
 from itertools import product
 from pathlib import Path

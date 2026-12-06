@@ -22,11 +22,11 @@ x = y ◇ ((((x ◇ x) ◇ x) ◇ ((y ◇ z) ◇ y)) ◇ (z ◇ y))      (E48217
 
 > **Theorem.** On every finite magma, E48217520 implies E42323216. The implication also holds on every magma, finite or not, whose left and right translations are all bijective. Conversely, E42323216 implies E48217520 on every magma.
 
-So E48217520 characterizes group division among finite magmas. In the data file's terms, it would move from `unknown-candidate` to `finite-equivalent`. The proof shows more: a finite model of E48217520 is a group with the operation `x ◇ y = x y⁻¹ k` for a fixed element `k`, which is right division for the shifted product `x ∘ y = x k⁻¹ y`.
+So E48217520 characterizes group division among finite magmas. In the data file's terms, it would move from `unknown-candidate` to `finite-equivalent`.
 
 ### Infinite magmas
 
-In the Lean Zulip chat (channel #Equational, thread "Infinite counterexamples", 7 October 2026), Douglas McNeil reported that E48217520 and its sibling E48217671 have infinite models that do not satisfy E42323216. We have not checked these models, and the Lean proofs posted in that thread cover other laws, not E48217520. If the report is confirmed, E48217520 is equivalent to E42323216 on finite magmas but not on all magmas. The finite theorem here is then the complete answer for this law, and `finite-equivalent` is its final class. Any such model must have a left translation that is not one-to-one or a cube map `x ↦ (x ◇ x) ◇ x` that is not onto, because every other model has bijective translations, and the second theorem below then applies (see the remark after Lemma 1 in [NOTE.md](NOTE.md)).
+In the Lean Zulip chat (channel #Equational, thread "Infinite counterexamples", 10 October 2026), Douglas McNeil reported that E48217520 and its sibling E48217671 have infinite models that do not satisfy E42323216. We have not checked these models, and the Lean proofs posted in that thread cover other laws, not E48217520. If the report is confirmed, E48217520 is equivalent to E42323216 on finite magmas but not on all magmas. The finite theorem here is then the complete answer for this law, and `finite-equivalent` is its final class. Any such model must have a left translation that is not one-to-one or a cube map `x ↦ (x ◇ x) ◇ x` that is not onto, because every other model has bijective translations, and then the theorem's second statement (bijective translations) applies (see the remark after Lemma 1 in [PROOF.md](PROOF.md)).
 
 ### The Lean statements
 
@@ -54,12 +54,12 @@ The first two are in [`HigmanNeumann48217520.lean`](lean/HigmanNeumann48217520.l
 3. The law forces the normal form `x ◇ y = A(x) B(y)⁻¹ k`, with `A, B` automorphisms.
 4. We show `A = B` (in fact both are the identity) by passing to central quotients. This uses a relation computation in the outer automorphism group, a computation for inner automorphisms, the abelian case, and a lift through the center. Then every square `x ◇ x` equals `k`, and constant squares give the Higman–Neumann law.
 
-The full argument is in [**NOTE.md**](NOTE.md), with the Lean declaration for every step.
+The full argument is in [**PROOF.md**](PROOF.md), with the Lean declaration for every step.
 
 ## What a reviewer needs to trust
 
-- **The statement.** E42323216 is ETP's existing definition. For E48217520, the patch adds one equation line, with a doc comment, to ETP's `Equations/Basic.lean`, and the law in it is copied character for character from ETP's data file. ETP's own numbering script maps both laws to their numbers. It was run with stand-ins for three `sympy` functions, which could not be installed. The files that state the result are short: [`Target.lean`](lean/HigmanNeumann48217520/Target.lean) (13 lines) and the root file [`HigmanNeumann48217520.lean`](lean/HigmanNeumann48217520.lean) (33 lines). `Target.lean` also defines `OpenHN.Goal`, the same implication on all magmas, which was the original open question; it is not proved here, and McNeil's reported infinite models ([above](#infinite-magmas)) would make it false. [Statement check](verification/STATEMENT-CHECK.md)
-- **Lean's kernel and the three standard axioms.** No `sorry`, no new axioms, and no options that skip checking. Two independent kernels accept the new declarations: Lean's own `leanchecker` and [Lean4Lean](https://github.com/digama0/lean4lean). Both re-check the declarations of the 18 new files and the edited equation file; Mathlib and the rest of ETP are taken as already checked.
+- **The statement.** E42323216 is ETP's existing definition. For E48217520, the patch adds one equation line, with a doc comment, to ETP's `Equations/Basic.lean`, and the law in it is copied character for character from ETP's data file. ETP's own numbering script maps both laws to their numbers. The script needs `sympy`, which could not be installed on the Windows machine used for that step, so its three imported functions (`binomial`, `catalan`, `bell`) were replaced by standard formulas, checked on small values. The files that state the result are short: [`Target.lean`](lean/HigmanNeumann48217520/Target.lean) (13 lines) and the root file [`HigmanNeumann48217520.lean`](lean/HigmanNeumann48217520.lean) (33 lines). `Target.lean` also defines `OpenHN.Goal`, the same implication on all magmas, which was the original open question; it is not proved here, and McNeil's reported infinite models ([above](#infinite-magmas)) would make it false. [Statement check](verification/STATEMENT-CHECK.md)
+- **Lean's kernel and the three standard axioms.** No `sorry`, no new axioms, and no options that skip checking. Two kernel checks accept the new declarations: Lean's own kernel, re-run on the compiled files by `leanchecker`, and [Lean4Lean](https://github.com/digama0/lean4lean), an independent implementation of the kernel. Both re-check the declarations of the 18 new files and the edited equation file; Mathlib and the rest of ETP are taken as already checked.
 
 Everything else, including the 18 new Lean files, is checked by the kernel. [Verification record](verification/README.md)
 
@@ -79,20 +79,23 @@ bash check.sh --full       # also build the whole ETP library with the patch
 
 | Path | Contents |
 | --- | --- |
-| [`NOTE.md`](NOTE.md) | The proof, written for mathematicians. |
-| [`lean/`](lean/) | The Lean source. A reading guide is at the end of NOTE.md. |
-| [`patches/`](patches/) | The Lean patch for ETP; two suggested updates for ETP, one to the class of 48217520 in the data file and one to the counts (21 → 22 and 13 → 12) in the data notes and the paper section; and a small patch to Lean4Lean that adds an `--exact` option (check only the named modules) and frees memory between batches. The data and paper patches are suggestions only: they change no wording, and ETP's maintainers decide any wording. |
-| [`verification/`](verification/) | What was checked, on the cloud machine and on the laptop, with the logs. |
-| [`PROVENANCE.md`](PROVENANCE.md) | How the proof was produced, including the use of AI. |
+| [`PROOF.md`](PROOF.md) | The proof, written for mathematicians. |
+| [`lean/`](lean/) | The Lean source. A reading guide is at the end of PROOF.md. |
+| [`patches/`](patches/) | The Lean patch for ETP; a suggested one-line update to ETP's data file that changes the class of 48217520 (a suggestion only: ETP's maintainers decide what is recorded); and a small patch to Lean4Lean that adds an `--exact` option (check only the named modules) and slightly rewrites the loop that frees memory regions. |
+| [`check.sh`](check.sh) | Fetches ETP at the pinned commit, applies the patch and runs the checks ([Check it yourself](#check-it-yourself)). |
+| [`scripts/`](scripts/) | Helper scripts that `check.sh` calls, including the batched Lean4Lean run. |
+| [`verification/`](verification/) | What was checked, on a cloud machine and on the author's laptop, with the logs. |
+| [`PROVENANCE.md`](PROVENANCE.md) | How the proof was produced, including the use of AI. Historical files it cites are in [`provenance/`](provenance/). |
 | [`other-candidates/`](other-candidates/) | Searches and partial progress on the other 12 candidates. **No further proofs.** |
+| [`CITATION.cff`](CITATION.cff) | How to cite this repository. |
 
 ## Use of AI
 
-The proof was found and formalized by AI agents (OpenAI Codex), directed by the repository owner. Anthropic's Claude reviewed the Lean code, re-ran the checks on the owner's laptop and wrote the documentation, including NOTE.md. The correctness claim rests on Lean's kernel and an independent checker, not on the agents. No mathematician has reviewed the proof yet. [PROVENANCE.md](PROVENANCE.md) gives the details.
+The proof was found and formalized by AI agents (OpenAI Codex), directed by the author. Anthropic's Claude reviewed the Lean code, re-ran the checks on the author's laptop and wrote the documentation, including PROOF.md. The correctness claim rests on Lean's kernel and an independent checker, not on the agents. No mathematician has reviewed the proof yet. [PROVENANCE.md](PROVENANCE.md) gives the details.
 
 ## About the author
 
-**Hristian Ignev**. _A short introduction, in the author's own words, will follow._
+**Hristian Ignev.** I work in product management and am not a professional mathematician. This result came out of a personal project to develop methods for solving maths problems with AI agents and checking their work in Lean. This open case was one of my test problems, and when the agents found a proof, I had it independently checked in Lean and documented so that mathematicians can verify it. Corrections and questions are welcome as GitHub issues on this repository.
 
 To cite this repository, use GitHub's "Cite this repository" button or [CITATION.cff](CITATION.cff).
 

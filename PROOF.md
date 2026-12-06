@@ -14,7 +14,7 @@ The second is the Higman–Neumann law. Its models are exactly the groups with r
 
 > **Theorem.** Every finite magma satisfying E48217520 satisfies E42323216. The same holds for every magma, finite or not, in which all left and right translations are bijective. Conversely, E42323216 implies E48217520 in every magma.
 
-So on finite magmas, E48217520 is another single law for group division. In the Equational Theories Project's [data file](https://github.com/teorth/equational_theories/blob/02b063b67143a897f070803482691c820770501d/data/Higman-Neumann.json), 48217520 is one of 13 `unknown-candidate` laws, which the paper describes as having "neither a counterexample nor a proof even for finite magmas" [ETP, §10]. This result would move it to `finite-equivalent`. For infinite magmas, Douglas McNeil has reported models of E48217520 that do not satisfy E42323216, in the Lean Zulip chat (channel #Equational, thread "Infinite counterexamples", 7 October 2026). We have not checked them. If they are confirmed, E48217520 is `finite-equivalent` and not equivalent to E42323216 on all magmas, so the theorem above is the full answer for this law.
+So on finite magmas, E48217520 is another single law for group division. In the Equational Theories Project's [data file](https://github.com/teorth/equational_theories/blob/02b063b67143a897f070803482691c820770501d/data/Higman-Neumann.json), 48217520 is one of 13 `unknown-candidate` laws, which the paper describes as having "neither a counterexample nor a proof even for finite magmas" [ETP, §10]. This result would move it to `finite-equivalent`. For infinite magmas, Douglas McNeil has reported models of E48217520 that do not satisfy E42323216, in the Lean Zulip chat (channel #Equational, thread "Infinite counterexamples", 10 October 2026). We have not checked them. If they are confirmed, E48217520 is `finite-equivalent` and not equivalent to E42323216 on all magmas, so the theorem above is the full answer for this law.
 
 _Context._ The Equational Theories Project searched all laws of order at most 8 for single axioms of group division. For the 21 laws it showed to be equivalent to E42323216 on finite magmas, the technique the paper illustrates is a short composition argument followed by an automated prover run [ETP, §10]. The 13 remaining candidates, E48217520 among them, resisted both proof and countermodel searches. The proof below instead identifies every finite model with a group isotope and then uses group theory.
 
@@ -101,7 +101,7 @@ These force $a = b = 1$. Let $r = b^{-1}a$, so $a = br$.
 - **$(ab)^2 = b$.** We have $ab = brb$. Rearranging $rbr = b^{-2}$ gives $brb = rb^{-1}$ and $rb^{-1}r = b^2$. Hence $(ab)^2 = rb^{-1}\,rb^{-1} = b^2b^{-1} = b$.
 - **$a = b = 1$.** The first relation gives $b^2r = ba = (ab)^2 = b$, so $r = b^{-1}$. Then $rbr = b^{-1}$ and $rbr = b^{-2}$, so $b = 1$ and $a = br = 1$.
 
-Thus $\bar A = \mathrm{Ad}_{\bar a}$ and $\bar B = \mathrm{Ad}_{\bar b}$ for some $\bar a, \bar b\in\bar G$. ∎ _Lean: `three_relations_trivial`, `automorphisms_inner_mod_center`._
+Thus $\bar A$ and $\bar B$ are inner: $\bar A = \mathrm{Ad}_{\bar a}$ and $\bar B = \mathrm{Ad}_{\bar b}$ for some elements $\bar a, \bar b\in\bar G$ (a new use of these letters, not the classes above). ∎ _Lean: `three_relations_trivial`, `automorphisms_inner_mod_center`._
 
 ### 4b. Inner automorphisms agree on the next quotient
 
@@ -113,7 +113,7 @@ In this subsection, $a, b$ are group elements again.
 
 $$1 = \lambda(y)\cdot z\,K(y)\,z^{-1}\cdot \rho(y)\qquad\text{for all } y, z,$$
 
-where $t = w\,v^{-1}w^{-1}u^2$, $K(y) = v\,y^{-1}t\,y\,v$, and, for a fixed $c\in H$,
+where $t = w\,v^{-1}w^{-1}u^2$, $K(y) = v\,y^{-1}t\,y\,v$, and $c = (1\diamond 1)\diamond 1$,
 
 $$\lambda(y) = u\,y\,v\,w^{-1}u,\qquad \rho(y) = w\,v\,y^{-1}w\,v^{-1}c^{-1}u^{-2}w.$$
 
@@ -135,7 +135,7 @@ _Lean: `candidate_abelian_maps_unrestricted`._ In $Y$, put $p = t^4$ and $q = s^
 
 ### 4d. Lifting through the center
 
-**Lemma 7.** If the normal-form operation satisfies E48217520 on $G$, and $\bar A = \bar B$ on $G/Z$, then $A = B = 1$.
+**Lemma 7.** If the normal-form operation satisfies E48217520 on $G$, and $\bar A = \bar B$ on $G/Z$, then $A = B$. (The proof gives $A = B = 1$; the Lean theorem `same_of_quotient_same` states $B = A$.)
 
 *Proof.* On $\bar G$ the operation has equal twists, $\bar x\diamond\bar y = \bar A(\bar x)\bar A(\bar y)^{-1}\bar k$. Every square is $\bar k$, and the law at $(x,x,x)$ gives $\bar x\diamond\bar k = \bar x$. At $\bar x = 1$ this gives $\bar A(\bar k) = \bar k$, and then $\bar A = 1$. So $\bar A = \bar B = 1$. _Lean: `equal_twist_is_identity`, `quotient_identities`._
 
@@ -151,8 +151,6 @@ _Lean: `frozenTerm_lift`, `totalError`._ The law makes this zero for all $x, y, 
 
 Start with the normal form on $G$. By 4a, $\bar A = \mathrm{Ad}_{\bar a}$ and $\bar B = \mathrm{Ad}_{\bar b}$ on $\bar G$, and the operation descends to $\bar G$. By Lemma 5 applied to $H = \bar G$, these induce the same automorphism of $\bar G/Z(\bar G)$. By Lemma 7 applied to $\bar G$, $\bar A = \bar B$. By Lemma 7 applied to $G$, $A = B$, in fact $A = B = 1$. So every square equals $k$, and Lemma 4 gives the Higman–Neumann law. ∎ _Lean: `candidate_twists_equal`, `reference_of_group_isotope`, `reference_of_bijective`, `reference_of_finite`._
 
-The argument shows more: the operation is exactly $x\diamond y = xy^{-1}k$, right division for the shifted product $x\circ y = xk^{-1}y$.
-
 ## 5. The converse
 
 Assume E42323216 and fix $y$, with $e = y\diamond y$. The law gives that rows are onto and that $L_e$ is one-to-one, from which every square equals $e$ and $a\diamond e = a$. From these one derives $(a\diamond c)\diamond(b\diamond c) = a\diamond b$. With $p = P(y,z)$ this gives $(e\diamond y)\diamond p = z\diamond y$. Substituting $p$ into the Higman–Neumann law yields E48217520. The Lean proof uses no axioms. ∎ _Lean: `Equation42323216_implies_Equation48217520`._
@@ -161,7 +159,7 @@ Assume E42323216 and fix $y$, with $e = y\diamond y$. The law gives that rows ar
 
 The theorems are stated with the project's own `Magma` class and `equation` definitions. The project's numbering script maps both laws to their equation numbers ([output](verification/logs/equation-id-both-laws.txt)). Strict compilation, Lean's kernel re-check and the axiom audit pass on two machines. The independent Lean4Lean checker passed on the current version of the patch on the owner's laptop, and on an earlier version on the cloud machine used by the AI agents. Both kernels re-check the declarations of the new files and of the edited equation file; Mathlib and the rest of ETP are taken as already checked. The axioms used are `propext`, `Classical.choice` and `Quot.sound`, and the converse uses none. [Verification record](verification/README.md) · [Statement check](verification/STATEMENT-CHECK.md)
 
-_This note was written by Anthropic's Claude from the Lean proof, which AI agents (OpenAI Codex) found and formalized under the repository owner's direction. The prose is a guide to the Lean code and omits some routine identities; the kernel checks the cited Lean declarations, not the prose. See [PROVENANCE.md](PROVENANCE.md)._
+_This note was written by Anthropic's Claude from the Lean proof, which AI agents (OpenAI Codex) found and formalized under the author's direction. The prose is a guide to the Lean code and omits some routine identities; the kernel checks the cited Lean declarations, not the prose. See [PROVENANCE.md](PROVENANCE.md)._
 
 ## Reading the Lean code
 

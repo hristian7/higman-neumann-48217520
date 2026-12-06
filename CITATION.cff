@@ -7,6 +7,8 @@ authors:
     family-names: Ignev
 repository-code: "https://github.com/hristian7/higman-neumann-48217520"
 license: Apache-2.0
+version: "1.0"
+date-released: "2026-12-06"
 abstract: >-
   A Lean 4 proof, built inside the Equational Theories Project, that the magma law
   x = y ◇ ((((x ◇ x) ◇ x) ◇ ((y ◇ z) ◇ y)) ◇ (z ◇ y)) (Equation 48217520) implies the
