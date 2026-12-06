@@ -5,7 +5,7 @@ set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
 sources="$PWD/equational_theories/ManuallyProved/HigmanNeumann48217520"
 environment=$(lake env printenv LEAN_PATH)
-python3 "$here/../bonus.py" data/Higman-Neumann.json
+python3 "$here/bonus.py" data/Higman-Neumann.json
 build=$(mktemp -d)
 trap 'rm -rf -- "$build"' EXIT
 cp "$here/SiblingRows.lean" "$here/SiblingRelations.lean" "$build/"

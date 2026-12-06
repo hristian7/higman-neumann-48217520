@@ -9,7 +9,7 @@ import json
 import runpy
 import sys
 
-bonus = runpy.run_path(str(Path(__file__).resolve().parents[1] / 'bonus.py'))
+bonus = runpy.run_path(str(Path(__file__).resolve().parent / 'bonus.py'))
 parse = bonus['parse_law']
 p, n = 0, 0
 

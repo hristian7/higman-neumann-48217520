@@ -4,7 +4,7 @@ import json
 import runpy
 import sys
 
-parse = runpy.run_path(str(Path(__file__).resolve().parents[1] / 'bonus.py'))['parse_law']
+parse = runpy.run_path(str(Path(__file__).resolve().parent / 'bonus.py'))['parse_law']
 
 
 def letters(t):

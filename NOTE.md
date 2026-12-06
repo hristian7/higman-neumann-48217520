@@ -14,7 +14,7 @@ The second is the Higman–Neumann law. Its models are exactly the groups with r
 
 > **Theorem.** Every finite magma satisfying E48217520 satisfies E42323216. The same holds for every magma, finite or not, in which all left and right translations are bijective. Conversely, E42323216 implies E48217520 in every magma.
 
-So on finite magmas, E48217520 is another single law for group division. In the Equational Theories Project's [data file](https://github.com/teorth/equational_theories/blob/02b063b67143a897f070803482691c820770501d/data/Higman-Neumann.json), 48217520 is one of 13 `unknown-candidate` laws, which the paper describes as having "neither a counterexample nor a proof even for finite magmas" [ETP, §10]. This result would move it to `finite-equivalent`. **Whether E48217520 implies E42323216 on all infinite magmas remains open.**
+So on finite magmas, E48217520 is another single law for group division. In the Equational Theories Project's [data file](https://github.com/teorth/equational_theories/blob/02b063b67143a897f070803482691c820770501d/data/Higman-Neumann.json), 48217520 is one of 13 `unknown-candidate` laws, which the paper describes as having "neither a counterexample nor a proof even for finite magmas" [ETP, §10]. This result would move it to `finite-equivalent`. For infinite magmas, Douglas McNeil has reported models of E48217520 that do not satisfy E42323216, in the Lean Zulip chat (channel #Equational, thread "Infinite counterexamples", 7 October 2026). We have not checked them. If they are confirmed, E48217520 is `finite-equivalent` and not equivalent to E42323216 on all magmas, so the theorem above is the full answer for this law.
 
 _Context._ The Equational Theories Project searched all laws of order at most 8 for single axioms of group division. For the 21 laws it showed to be equivalent to E42323216 on finite magmas, the technique the paper illustrates is a short composition argument followed by an automated prover run [ETP, §10]. The 13 remaining candidates, E48217520 among them, resisted both proof and countermodel searches. The proof below instead identifies every finite model with a group isotope and then uses group theory.
 
@@ -42,7 +42,7 @@ so E48217520 says that $x = L_y\,R_{Q(y,z)}\,R_{P(y,z)}\,C(x)$ for all $x, y, z$
 
 On a finite set, a map from the set to itself is one-to-one exactly when it is onto. So $C$ is bijective, each $R_a$ is one-to-one on the image of $C$ (which is everything) and hence bijective, and each $L_y$ is bijective. _Lean: `candidate_bijective_of_finite`, `candidate_finite_bijective`._ The empty magma satisfies every law, so we may also fix a base point.
 
-_Remark (infinite magmas)._ Finiteness is used only in this paragraph. In any model, rows are onto and $C$ is one-to-one (Lemma 1). If moreover every row is one-to-one and $C$ is onto, then the columns are one-to-one and onto, and everything below applies unchanged. _Lean: `candidate_right_injective_of_cube_surjective`, `candidate_right_surjective_of_left_injective`._ So the open infinite case reduces to showing that the rows are injective and $C$ is surjective in every model.
+_Remark (infinite magmas)._ Finiteness is used only in this paragraph. In any model, rows are onto and $C$ is one-to-one (Lemma 1). If moreover every row is one-to-one and $C$ is onto, then the columns are one-to-one and onto, and everything below applies unchanged. _Lean: `candidate_right_injective_of_cube_surjective`, `candidate_right_surjective_of_left_injective`._ So a model of E48217520 that fails E42323216 (necessarily infinite) must have a row that is not one-to-one or a map $C$ that is not onto. The infinite models reported by McNeil (see "The result" above) must fail one of these two properties.
 
 ## 2. A disguised group
 
@@ -159,7 +159,7 @@ Assume E42323216 and fix $y$, with $e = y\diamond y$. The law gives that rows ar
 
 ## How this was checked
 
-The theorems are stated with the project's own `Magma` class and `equation` definitions. The project's numbering script maps both laws to their equation numbers ([output](verification/logs/equation-id-both-laws.txt)). Strict compilation, Lean's kernel re-check and the axiom audit pass on two machines. The independent Lean4Lean checker passed on the current version of the patch on one machine, and on an earlier version on the other. Both kernels re-check the declarations of the new files and of the edited equation file; Mathlib and the rest of ETP are taken as already checked. The axioms used are `propext`, `Classical.choice` and `Quot.sound`, and the converse uses none. [Verification record](verification/README.md) · [Statement check](verification/STATEMENT-CHECK.md)
+The theorems are stated with the project's own `Magma` class and `equation` definitions. The project's numbering script maps both laws to their equation numbers ([output](verification/logs/equation-id-both-laws.txt)). Strict compilation, Lean's kernel re-check and the axiom audit pass on two machines. The independent Lean4Lean checker passed on the current version of the patch on the owner's laptop, and on an earlier version on the cloud machine used by the AI agents. Both kernels re-check the declarations of the new files and of the edited equation file; Mathlib and the rest of ETP are taken as already checked. The axioms used are `propext`, `Classical.choice` and `Quot.sound`, and the converse uses none. [Verification record](verification/README.md) · [Statement check](verification/STATEMENT-CHECK.md)
 
 _This note was written by Anthropic's Claude from the Lean proof, which AI agents (OpenAI Codex) found and formalized under the repository owner's direction. The prose is a guide to the Lean code and omits some routine identities; the kernel checks the cited Lean declarations, not the prose. See [PROVENANCE.md](PROVENANCE.md)._
 
@@ -171,6 +171,7 @@ The Lean files use a few internal names:
 | --- | --- |
 | `OpenHN.candidate op` | E48217520 for the operation `op`, quantified over all $x, y, z$ (in `Target.lean`) |
 | `OpenHN.reference op` | E42323216 for `op` (in `Target.lean`) |
+| `OpenHN.Goal` | the implication from `candidate` to `reference` on every magma, finite or not (in `Target.lean`). It states the original open question. It is **not** proved here: it appears only in a restatement in `Algebra.lean`, and McNeil's reported infinite models (see "The result") would make it false. |
 | `twisted A B k` | the operation $x\diamond y = A(x)B(y)^{-1}k$ (in `Twisted.lean`) |
 | `quotientCenterAut A` | the automorphism of $G/Z(G)$ induced by $A$ (in `CenterDefs.lean`) |
 

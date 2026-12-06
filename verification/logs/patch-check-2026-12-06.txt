@@ -1,0 +1,39 @@
+Check of the suggested data and paper patches, 2026-12-06 10:23 UTC
+ETP commit: 02b063b67143a897f070803482691c820770501d
+Fetched with: gh api "repos/teorth/equational_theories/contents/<path>?ref=02b063b67143a897f070803482691c820770501d" -H "Accept: application/vnd.github.raw"
+Run in a folder holding only these three fetched files. PATCHES is this repository's patches/ folder.
+git version 2.46.2.windows.1
+
+SHA-256 of the fetched files and the patches:
+6583d404df170eb66ff2ea5f1f0f43a2730b366553bd8a99fe8f76765672a99d  data/Higman-Neumann.json
+ea812553d8080ead40d6a773f52161d5bde9166901263f78a9997a66090a846b  data/Higman-Neumann.md
+8b483a117520b8f6a553b87a1ff6bc03a6470313fde66a219919dc0204b35161  paper/higman.tex
+61791fbbba1d70f814253f9940982ff310df4353ae664702f533e6c332b74503  patches/higman-data.diff
+1b03a2b20b4a6eba9928888636daff8b23b9c8b01c53411973ddc71b2a51bf20  patches/higman-paper.diff
+
+$ git apply --check -v $PATCHES/higman-data.diff $PATCHES/higman-paper.diff
+Checking patch data/Higman-Neumann.json...
+Checking patch data/Higman-Neumann.md...
+Checking patch paper/higman.tex...
+exit status 0
+
+$ git apply --stat $PATCHES/higman-data.diff $PATCHES/higman-paper.diff
+ data/Higman-Neumann.json |    2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ data/Higman-Neumann.md   |    4 ++--
+ paper/higman.tex         |    6 +++---
+ 2 files changed, 5 insertions(+), 5 deletions(-)
+
+Both patches applied to a second copy, then compared word by word with the original:
+data/Higman-Neumann.json: 216 lines before, 216 lines after
+  line 21: ...48273989, "class" : ["unknown-candidate"},] -> ["finite-equivalent"},]
+data/Higman-Neumann.md: 57 lines before, 57 lines after
+  line 39: ...| `finite-equivalent` | [21] -> [22]
+  line 40: ...| `unknown-candidate` | [13] -> [12]
+paper/higman.tex: 55 lines before, 55 lines after
+  line 48: ...implication $\E\modelsfin\E_{\mathrm{HN}}$ for [$21$~laws~$\E$,] -> [$22$~laws~$\E$,]
+  line 52: ...The remaining [$13$~candidates] -> [$12$~candidates]
+  line 54: ...characterizing Ward quasigroups, [$21$~characterizing] -> [$22$~characterizing]
+  line 54: ...infinite ones, and [$13$~candidates] -> [$12$~candidates]
+Class counts in the patched data/Higman-Neumann.json: {'HN-equivalent': 179, 'finite-equivalent': 22, 'unknown-candidate': 12}
+exit status 0

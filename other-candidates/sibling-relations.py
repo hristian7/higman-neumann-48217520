@@ -2,10 +2,10 @@
 from pathlib import Path
 import runpy
 
-root = Path(__file__).resolve().parents[3]
-helpers = runpy.run_path(str(root/'practice/science/mathematics/infinite-case/check_finite_expansions.py'))
+root = Path(__file__).resolve().parents[1]
+helpers = runpy.run_path(str(root/'verification'/'check_finite_expansions.py'))
 word, mul, inv, aut, counts = (helpers[k] for k in ('word','multiply','inverse','automorphism','central_counts'))
-p = Path(__file__).resolve().parents[1]
+p = root/'verification'
 poly = runpy.run_path(str(p/'check-abelian-note.py'))
 atom, identity, zero = [poly[k] for k in ('atom','ONE','ZERO')]
 

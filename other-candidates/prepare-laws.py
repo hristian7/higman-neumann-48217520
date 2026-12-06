@@ -4,7 +4,7 @@ import json
 import runpy
 import sys
 
-parse = runpy.run_path(str(Path(__file__).resolve().parents[1] / 'bonus.py'))['parse_law']
+parse = runpy.run_path(str(Path(__file__).resolve().parent / 'bonus.py'))['parse_law']
 rows = json.loads(Path(sys.argv[1]).read_text())
 selected = [r for r in rows if r['class']=='unknown-candidate' or r['id']==42323216]
 for row in selected:
